@@ -1,0 +1,51 @@
+---
+import { Picture } from 'astro:assets';
+import hero from '../assets/photos/hero.jpg';
+import { site } from '../data/site';
+import { getCopy, pathFor, type Locale } from '../i18n';
+import Button from './Button.astro';
+import Disclosure from './Disclosure.astro';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+const home = pathFor('/', locale);
+const book = site.booking || `${home}#contact`;
+---
+<section class="hero" data-tone="dark" id="top">
+  <div class="hero__media">
+    <Picture
+      src={hero}
+      formats={['avif', 'webp']}
+      widths={[800, 1280, 1920]}
+      sizes="100vw"
+      alt={t.hero.alt}
+      loading="eager"
+      fetchpriority="high"
+      decoding="sync"
+      data-critical
+    />
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <canvas class="wave hero__wave" data-wave="hero" aria-hidden="true"></canvas>
+
+  <div class="wrap hero__inner">
+    <div class="hero__top">
+      <p class="mantra" data-reveal="fade" data-intro data-delay="0.15">{t.hero.mantra}</p>
+      <h1 class="display hero__title">
+        <span class="hero__line" data-split="chars" data-intro>{t.hero.first}</span>
+        <span class="hero__line" data-split="chars" data-intro data-delay="0.12">{t.hero.last}</span>
+      </h1>
+    </div>
+    <div class="hero__foot">
+      <p class="lede hero__sub" data-split="lines" data-intro data-delay="0.5">{t.hero.sub}</p>
+      <div class="hero__ctas" data-reveal="up" data-intro data-delay="0.7">
+        <Button href={book} resonate>{t.cta.book}</Button>
+        <div class="cta-col">
+          <Button href={site.referral} variant="ghost" sponsored resonate>{t.cta.shop}</Button>
+          <Disclosure locale={locale} />
+        </div>
+        <Button href={pathFor('/watch', locale)} variant="ghost" resonate>{t.cta.watch}</Button>
+      </div>
+    </div>
+  </div>
+</section>

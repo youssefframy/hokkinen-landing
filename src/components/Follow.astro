@@ -1,0 +1,28 @@
+---
+import { site, followOrder } from '../data/site';
+import { getCopy, type Locale } from '../i18n';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<section class="section follow" id="follow" data-tone="dark" aria-labelledby="follow-h">
+  <div class="band" aria-hidden="true"><canvas class="wave" data-wave="band"></canvas></div>
+  <div class="wrap grid follow__head">
+    <h2 class="h2" id="follow-h" data-split="lines">{t.follow.title}</h2>
+    <p class="lede sub" data-reveal="fade">{t.follow.intro}</p>
+  </div>
+  <ul class="wrap rows">
+    {followOrder.map((key, i) => {
+      const row = t.follow.rows[key];
+      return (
+        <li data-reveal="clip" data-delay={i * 0.04}>
+          <a class="row" href={site.links[key].href} rel="noopener" target="_blank" data-astro-prefetch="false" data-resonate>
+            <span class="row__name">{row.name}</span>
+            <span class="row__meta">{row.meta}</span>
+            <span class="row__arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</section>

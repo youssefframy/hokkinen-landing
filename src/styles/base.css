@@ -1,0 +1,84 @@
+/* FOUNDATION + ENGINE CSS. Edit to change engine behaviour only; the look lives in tokens.css and site.css. */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html {
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  background: var(--midnight);
+  color: var(--bone);
+}
+body {
+  min-height: 100dvh;
+  font-family: var(--f-body);
+  font-size: var(--t-body);
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  overflow-x: clip;
+  background: var(--midnight);
+}
+img, picture, video, canvas, svg { display: block; max-width: 100%; }
+img { height: auto; }
+input, button, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; padding: 0; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; padding: 0; }
+h1, h2, h3, h4 { font-weight: inherit; font-size: inherit; text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--gold); color: var(--midnight); }
+
+/* Accessibility */
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+#main:focus { outline: none; }
+.skip-link {
+  position: fixed; left: var(--gutter); top: var(--gutter); z-index: calc(var(--z-loader) + 1);
+  padding: 0.8em 1.2em; background: var(--gold); color: var(--midnight); font-weight: 600;
+  transform: translateY(-300%);
+}
+.skip-link:focus-visible { transform: none; outline-color: var(--bone); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+#main { position: relative; z-index: var(--z-content); }
+
+/* Hidden-until-revealed: only when motion is allowed and JS runs (no flash, no lost content) */
+.motion [data-split], .motion [data-reveal] { visibility: hidden; }
+.split-line { padding-bottom: 0.1em; margin-bottom: -0.1em; }
+[data-split] > *, [data-split] > * > * { text-indent: 0; }
+
+/* Page transition: two midnight lids close from top and bottom and meet in a gold seam */
+#curtain { position: fixed; inset: 0; z-index: var(--z-curtain); pointer-events: none; visibility: hidden; overflow: hidden; }
+.curtain__lid { position: absolute; left: 0; right: 0; height: 50.2%; background: var(--midnight); transform: scaleY(0); }
+.curtain__lid--top { top: 0; transform-origin: 50% 0; }
+.curtain__lid--bottom { bottom: 0; transform-origin: 50% 100%; }
+.curtain__lid::after { content: ''; position: absolute; left: 0; right: 0; height: 2px; background: var(--gold); }
+.curtain__lid--top::after { bottom: 0; }
+.curtain__lid--bottom::after { top: 0; }
+
+/* Loader: a gold line wakes up, then opens like an eyelid onto the hero */
+#loader { position: fixed; inset: 0; z-index: var(--z-loader); color: var(--bone); }
+.loader__lid { position: absolute; left: 0; right: 0; height: 50.2%; background: var(--midnight); }
+.loader__lid--top { top: 0; transform-origin: 50% 0; }
+.loader__lid--bottom { bottom: 0; transform-origin: 50% 100%; }
+.loader__wave { position: absolute; left: 0; right: 0; top: 50%; height: 36vh; margin-top: -18vh; width: 100%; }
+.loader__name, .loader__count {
+  position: absolute; font-family: var(--f-display); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.loader__name { left: var(--gutter); top: var(--gutter); font-size: var(--t-xs); font-family: var(--f-body); font-weight: 600; letter-spacing: 0.12em; }
+.loader__count { right: var(--gutter); bottom: var(--gutter); font-size: clamp(4rem, 2rem + 9vw, 11rem); line-height: 0.9; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--gold); }
+html:not(.js) #loader, #loader[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

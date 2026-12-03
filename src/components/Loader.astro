@@ -1,0 +1,13 @@
+---
+import { site } from '../data/site';
+import { getCopy, type Locale } from '../i18n';
+const { locale = 'en' } = Astro.props as { locale?: Locale };
+const t = getCopy(locale);
+---
+<div id="loader" role="status" aria-label={t.a11y.loading}>
+  <div class="loader__lid loader__lid--top"></div>
+  <div class="loader__lid loader__lid--bottom"></div>
+  <canvas class="loader__wave wave" data-wave="loader" aria-hidden="true" style="color:var(--gold)"></canvas>
+  <span class="loader__name" data-loader-out>{site.name}</span>
+  <span class="loader__count" data-loader-out data-loader-count>0 Hz</span>
+</div>

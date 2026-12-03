@@ -1,0 +1,69 @@
+/* DESIGN TOKENS. Names are the contract; see DESIGN.md for the reasoning behind each value. */
+
+@font-face { font-family: 'Boska'; src: url('/fonts/boska-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Boska'; src: url('/fonts/boska-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'General Sans'; src: url('/fonts/general-sans-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'General Sans'; src: url('/fonts/general-sans-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'General Sans'; src: url('/fonts/general-sans-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  /* Palette (named by role in DESIGN.md) */
+  --midnight: #0e1330;
+  --gold: #e0b12e;
+  --gold-muted: #ccab61;
+  --bone: #f8f6f2;
+  --sand: #f2ebde;
+  --muted: #55677a; /* replaces Slate #77899B: 5.4:1 on Bone, passes AA at small sizes */
+  --overlay: rgb(4 24 39 / 0.75);
+
+  /* Tone defaults = dark. Sections override through [data-tone]. */
+  --bg: var(--midnight);
+  --fg: var(--bone);
+  --sub: rgb(248 246 242 / 0.84);
+  --rule: var(--gold-muted);
+  --hair: rgb(204 171 97 / 0.32);
+  --focus: var(--gold);
+  --wave: var(--gold);
+  --btn-bg: var(--gold);
+  --btn-fg: var(--midnight);
+  --btn-hbg: var(--bone);
+  --btn-hfg: var(--midnight);
+
+  /* Type */
+  --f-display: 'Boska', 'Times New Roman', serif;
+  --f-body: 'General Sans', system-ui, sans-serif;
+  --t-mega: clamp(3.4rem, 0.4rem + 15.4vw, 14rem);
+  --t-xl: clamp(2.5rem, 1.3rem + 4.6vw, 6rem);
+  --t-l: clamp(1.75rem, 1.2rem + 2vw, 3.25rem);
+  --t-m: clamp(1.25rem, 1.08rem + 0.7vw, 1.75rem);
+  --t-body: clamp(1.0625rem, 1rem + 0.2vw, 1.1875rem);
+  --t-s: 0.875rem;
+  --t-xs: 0.8125rem;
+
+  /* Space */
+  --u: clamp(0.5rem, 0.35rem + 0.6vw, 1rem);
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --pad-airy: clamp(6rem, 3rem + 10vw, 11rem);
+  --pad: clamp(4.5rem, 2.5rem + 7vw, 8rem);
+  --pad-tight: clamp(3rem, 2rem + 4vw, 5rem);
+  --max: 1560px;
+  --header-h: 4.5rem;
+
+  /* Shape: one rule. */
+  --radius: 0;
+
+  /* Motion: damped, struck-string. */
+  --e-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layers */
+  --z-content: 1;
+  --z-header: 50;
+  --z-menu: 60;
+  --z-curtain: 90;
+  --z-loader: 100;
+}
+
+[data-tone='dark'] { --bg: var(--midnight); --fg: var(--bone); --sub: rgb(248 246 242 / 0.84); --rule: var(--gold-muted); --hair: rgb(204 171 97 / 0.32); --focus: var(--gold); --wave: var(--gold); --btn-bg: var(--gold); --btn-fg: var(--midnight); --btn-hbg: var(--bone); --btn-hfg: var(--midnight); }
+[data-tone='light'] { --bg: var(--bone); --fg: var(--midnight); --sub: var(--muted); --rule: var(--midnight); --hair: rgb(14 19 48 / 0.18); --focus: var(--midnight); --wave: var(--midnight); --btn-bg: var(--gold); --btn-fg: var(--midnight); --btn-hbg: var(--midnight); --btn-hfg: var(--gold); }
+[data-tone='sand'] { --bg: var(--sand); --fg: var(--midnight); --sub: #4a5b6e; --rule: var(--midnight); --hair: rgb(14 19 48 / 0.18); --focus: var(--midnight); --wave: var(--midnight); --btn-bg: var(--gold); --btn-fg: var(--midnight); --btn-hbg: var(--midnight); --btn-hfg: var(--gold); }
+[data-tone='gold'] { --bg: var(--gold); --fg: var(--midnight); --sub: rgb(14 19 48 / 0.82); --rule: var(--midnight); --hair: rgb(14 19 48 / 0.3); --focus: var(--midnight); --wave: var(--midnight); --btn-bg: var(--midnight); --btn-fg: var(--gold); --btn-hbg: var(--bone); --btn-hfg: var(--midnight); }

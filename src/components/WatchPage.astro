@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCopy, type Locale } from '../i18n';
+import { site } from '../data/site';
+import { getVideos } from '../lib/youtube';
+import VideoFacade from './VideoFacade.astro';
+import Podcast from './Podcast.astro';
+import Button from './Button.astro';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+const videos = await getVideos(9);
+const fmt = new Intl.DateTimeFormat(locale === 'sv' ? 'sv-SE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base locale={locale} path="/watch" title={`${t.meta.watchTitle} | ${site.name}`} description={t.meta.watchDescription}>
+  <section class="section" data-tone="dark">
+    <div class="wrap page-head">
+      <p class="mantra" data-reveal="fade" data-intro>{t.watch.mantra}</p>
+      <h1 class="display" data-split="lines" data-intro>{t.watch.pageTitle}</h1>
+      <p class="lede sub" data-reveal="fade" data-intro data-delay="0.3">{t.watch.pageIntro}</p>
+    </div>
+    <div class="band" aria-hidden="true"><canvas class="wave" data-wave="band"></canvas></div>
+    <div class="wrap" style="padding-bottom: var(--pad)">
+      {videos.length ? (
+        <ul class="vgrid">
+          {videos.map((v) => (
+            <li data-reveal="up">
+              <VideoFacade video={v} locale={locale} />
+              <h2 class="vid-title">{v.title}</h2>
+              {!/\b20\d\d\b/.test(v.title) && <time class="vid-date" datetime={v.published}>{fmt.format(new Date(v.published))}</time>}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div class="watch__more">
+          <p class="lede">{t.watch.unavailable}</p>
+          <Button href={site.links.youtube.href} variant="ghost" external>{t.watch.youtube}</Button>
+        </div>
+      )}
+    </div>
+    <div style="padding-bottom: var(--pad)"><Podcast locale={locale} /></div>
+  </section>
+</Base>

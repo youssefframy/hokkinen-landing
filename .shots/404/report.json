@@ -1,0 +1,200 @@
+{
+  "url": "http://127.0.0.1:4400/__shoot-missing-page-1796206735787",
+  "errors": [],
+  "failed": [
+    "[desktop] 404 http://127.0.0.1:4400/__shoot-missing-page-1796206735787",
+    "[keyboard] 404 http://127.0.0.1:4400/sv/404",
+    "[keyboard] http://127.0.0.1:4400/sv/404 net::ERR_ABORTED"
+  ],
+  "desktop": {
+    "loadMs": 50,
+    "loaderMs": 1729,
+    "settledMs": 3468,
+    "vitals": {
+      "lcpMs": 36,
+      "lcpElement": "span.loader__count",
+      "cls": 0.006
+    },
+    "height": 900,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "LOST THE\nFREQUENCY."
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Lost the frequency | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    },
+    "nav": {
+      "href": "/",
+      "scrollYAfter": 0,
+      "title": "Michael Hokkinen | Awaken your power. Live like magic."
+    },
+    "idleMotion": true,
+    "idleAt": "top"
+  },
+  "mobile": {
+    "throttled": true,
+    "loadMs": 1944,
+    "loaderMs": 3279,
+    "settledMs": 5187,
+    "vitals": {
+      "lcpMs": 3612,
+      "lcpElement": "p.lede",
+      "cls": 0.003
+    },
+    "height": 844,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "LOST THE\nFREQUENCY."
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Lost the frequency | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    }
+  },
+  "files": [
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-00-firstpaint.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-07-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-90-transition-a.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-90-transition-b.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-90-transition-c.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-91-after-nav.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/d-92-back.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/k-01-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/k-02-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/k-03-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/k-04-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-01-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-01-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-02-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-02-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-03-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-03-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-04-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-04-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-05-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/h-05-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/m-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/r-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/404/r-02-mid.png"
+  ],
+  "notes": [
+    "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
+    "mobile runs at 4x CPU slowdown on slow 4G: mobile.vitals and mobile.scrollFps are the numbers that count",
+    "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
+    "settledMs: ms from navigation by which the first screen stopped changing, never before the fixed wait. null: still changing at the cap, either a long intro or continuous motion (a live shader, video); d-01-hero / m-01-hero tell which. reduced.moving: the screen was still changing 1.5 s after load with reduced motion on"
+  ],
+  "keyboard": {
+    "stops": [
+      "a \"Skip to content\"",
+      "button \"MENU\"",
+      "a \"MICHAEL HOKKINEN\"",
+      "a \"EN\"",
+      "a \"SV\"",
+      "a \"BOOK BOOK\"",
+      "a \"BACK HOME BACK HOME\"",
+      "(body: focus left the page)"
+    ],
+    "skipLinkFirst": true,
+    "noVisibleFocus": [],
+    "invisibleFocus": [],
+    "stuck": false
+  },
+  "hover": {
+    "targets": [
+      {
+        "shot": "h-01",
+        "label": "button \"Menu Close\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-02",
+        "label": "a \"Back home\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "borderColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-03",
+        "label": "a \"Michael Hokkinen\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "color",
+          "borderColor",
+          "textDecorationColor",
+          "letterSpacing"
+        ]
+      },
+      {
+        "shot": "h-04",
+        "label": "a \"EN\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "translate"
+        ]
+      },
+      {
+        "shot": "h-05",
+        "label": "a \"Book\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "color",
+          "textDecorationColor",
+          "borderColor",
+          "transform",
+          "opacity"
+        ]
+      }
+    ],
+    "noHoverChange": [],
+    "colorOnly": [],
+    "covered": [],
+    "cursorFollower": false
+  },
+  "reduced": {
+    "hiddenText": 0,
+    "moving": false
+  },
+  "a11y": {
+    "violations": [],
+    "serious": 0,
+    "contrastNeedsReview": 9
+  }
+}

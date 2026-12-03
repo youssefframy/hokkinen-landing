@@ -1,0 +1,34 @@
+---
+import { site } from '../data/site';
+import { getCopy, type Locale } from '../i18n';
+import Button from './Button.astro';
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<div class="wrap" data-reveal="up">
+<div class="grid pod">
+  <div class="pod__copy">
+    <h3 class="h2 pod__title">{t.watch.podcastTitle}</h3>
+    <p>{t.watch.podcastLine}</p>
+    <a class="pod__link" href={site.links.podcast.href} rel="noopener" target="_blank" data-astro-prefetch="false">{t.watch.podcastOpen}</a>
+  </div>
+  <div class="pod__player" data-spotify-id={site.spotifyShowId}>
+    <Button as="button" variant="ghost" class="pod__load" resonate>{t.watch.podcastPlay}</Button>
+  </div>
+</div>
+</div>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const trigger = (e.target as Element).closest('.pod__load');
+    const box = trigger?.closest<HTMLElement>('[data-spotify-id]');
+    if (!box) return;
+    e.preventDefault();
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://open.spotify.com/embed/show/${box.dataset.spotifyId}?utm_source=generator&theme=0`;
+    iframe.title = 'The Michael Show on Spotify';
+    iframe.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+    iframe.loading = 'lazy';
+    box.replaceChildren(iframe);
+  });
+</script>

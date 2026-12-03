@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import { getCopy } from '../i18n';
+const t = getCopy('en');
+---
+<Base locale="en" path="/404" title={`${t.meta.notFoundTitle} | Michael Hokkinen`} footer={false} noindex>
+  <section class="nf" data-tone="dark">
+    <canvas class="wave gold__wave" data-wave="flat" aria-hidden="true" style="position:absolute;inset:0;z-index:-1"></canvas>
+    <h1 class="display" data-split="lines" data-intro>{t.notFound.title}</h1>
+    <p class="lede" data-reveal="fade" data-intro data-delay="0.3">{t.notFound.p}</p>
+    <Button href="/">{t.cta.home}</Button>
+  </section>
+</Base>

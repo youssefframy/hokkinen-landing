@@ -1,0 +1,171 @@
+{
+  "url": "http://127.0.0.1:4400/watch",
+  "errors": [],
+  "failed": [],
+  "desktop": {
+    "loadMs": 65,
+    "loaderMs": 1717,
+    "settledMs": 3446,
+    "vitals": {
+      "lcpMs": 348,
+      "lcpElement": "img",
+      "cls": 0.006
+    },
+    "height": 2958,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "WATCH AND LISTEN"
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Watch and listen | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    },
+    "nav": {
+      "href": "/",
+      "scrollYAfter": 0,
+      "title": "Michael Hokkinen | Awaken your power. Live like magic."
+    },
+    "idleMotion": true,
+    "idleAt": "top"
+  },
+  "mobile": {
+    "throttled": true,
+    "loadMs": 2356,
+    "loaderMs": 3676,
+    "settledMs": 5648,
+    "vitals": {
+      "lcpMs": 2372,
+      "lcpElement": "img",
+      "cls": 0.003
+    },
+    "height": 3017,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "WATCH\nAND LISTEN"
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Watch and listen | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    }
+  },
+  "files": [
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-00-firstpaint.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-07-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-90-transition-a.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-90-transition-b.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-90-transition-c.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-91-after-nav.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/d-92-back.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/k-01-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/k-02-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/k-03-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/k-04-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-01-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-01-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-02-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-02-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-03-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/h-03-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/m-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/r-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/watch/r-02-mid.png"
+  ],
+  "notes": [
+    "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
+    "mobile runs at 4x CPU slowdown on slow 4G: mobile.vitals and mobile.scrollFps are the numbers that count",
+    "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
+    "settledMs: ms from navigation by which the first screen stopped changing, never before the fixed wait. null: still changing at the cap, either a long intro or continuous motion (a live shader, video); d-01-hero / m-01-hero tell which. reduced.moving: the screen was still changing 1.5 s after load with reduced motion on"
+  ],
+  "keyboard": {
+    "stops": [
+      "a \"Skip to content\"",
+      "button \"MENU\"",
+      "a \"MICHAEL HOKKINEN\"",
+      "a \"EN\"",
+      "a \"SV\"",
+      "a \"BOOK BOOK\"",
+      "button \"Play video: hej då\"",
+      "button \"Play video: 25 november 2026\"",
+      "button \"Play video: 24 november 2026\"",
+      "a \"YouTube\"",
+      "a \"Instagram\"",
+      "a \"TikTok\""
+    ],
+    "skipLinkFirst": true,
+    "noVisibleFocus": [],
+    "invisibleFocus": [],
+    "stuck": false
+  },
+  "hover": {
+    "targets": [
+      {
+        "shot": "h-01",
+        "label": "button \"Menu Close\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-02",
+        "label": "button \"Play video: hej då\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-03",
+        "label": "a \"YouTube\"",
+        "interactive": true,
+        "primary": false,
+        "react": "moves",
+        "changed": [
+          "color",
+          "borderColor",
+          "textDecorationColor",
+          "backgroundSize"
+        ]
+      }
+    ],
+    "noHoverChange": [],
+    "colorOnly": [],
+    "covered": [],
+    "cursorFollower": false
+  },
+  "reduced": {
+    "hiddenText": 0,
+    "moving": false
+  },
+  "a11y": {
+    "violations": [],
+    "serious": 0,
+    "contrastNeedsReview": 13
+  }
+}

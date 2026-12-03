@@ -1,0 +1,83 @@
+---
+import { site } from '../data/site';
+import { getCopy, pathFor, type Locale } from '../i18n';
+import LangSwitch from './LangSwitch.astro';
+import Button from './Button.astro';
+
+const { locale, path } = Astro.props as { locale: Locale; path: string };
+const t = getCopy(locale);
+const home = pathFor('/', locale);
+const book = site.booking || `${home}#contact`;
+const links = [
+  { href: `${home}#story`, label: t.nav.story },
+  { href: `${home}#take`, label: t.nav.take },
+  { href: pathFor('/watch', locale), label: t.nav.watch },
+  { href: `${home}#contact`, label: t.nav.contact },
+];
+---
+<header class="hdr">
+  <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+    <span class="hdr__bars" aria-hidden="true"><i></i><i></i></span>
+    <span data-label-closed>{t.a11y.menu}</span>
+    <span data-label-open hidden>{t.a11y.close}</span>
+  </button>
+  <a class="hdr__brand" href={home} aria-label={t.a11y.home}>{site.name}</a>
+  <div class="hdr__end">
+    <LangSwitch locale={locale} path={path} />
+    <Button class="hdr__cta" href={book} variant="ghost" small>{t.cta.bookShort}</Button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label={t.a11y.menu} inert>
+  <ul class="menu__list">
+    {links.map((l) => (
+      <li><a class="menu__link" href={l.href} data-menu-link>{l.label}</a></li>
+    ))}
+  </ul>
+  <div class="menu__foot">
+    <a href={pathFor('/disclosure', locale)} data-menu-link>{t.nav.disclosure}</a>
+    <span>{t.disclosure}</span>
+  </div>
+</nav>
+
+<script>
+  import { startScroll, stopScroll } from '../engine';
+
+  const html = document.documentElement;
+  const isOpen = () => html.classList.contains('menu-open');
+
+  function set(open: boolean) {
+    const btn = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+    const menu = document.getElementById('menu');
+    if (!btn || !menu) return;
+    html.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.querySelector<HTMLElement>('[data-label-closed]')!.hidden = open;
+    btn.querySelector<HTMLElement>('[data-label-open]')!.hidden = !open;
+    menu.toggleAttribute('inert', !open);
+    document.getElementById('main')?.toggleAttribute('inert', open);
+    document.querySelector('.footer')?.toggleAttribute('inert', open);
+    if (open) { stopScroll(); (menu.querySelector('a') as HTMLElement)?.focus(); }
+    else { startScroll(); }
+  }
+
+  document.addEventListener('click', (e) => {
+    const t = e.target as Element;
+    if (t.closest('[data-menu-toggle]')) return set(!isOpen());
+    if (t.closest('[data-menu-link]')) set(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') {
+      set(false);
+      document.querySelector<HTMLElement>('[data-menu-toggle]')?.focus();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    const f = [...document.querySelectorAll<HTMLElement>('.hdr a, .hdr button, .menu a')].filter((el) => el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  document.addEventListener('astro:before-preparation', () => { if (isOpen()) set(false); });
+</script>

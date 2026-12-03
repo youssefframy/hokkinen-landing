@@ -1,0 +1,34 @@
+---
+import { Picture } from 'astro:assets';
+import story from '../assets/photos/story.jpg';
+import { getCopy, type Locale } from '../i18n';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<section class="section story" id="story" data-tone="light" aria-labelledby="story-h">
+  <div class="wrap grid story__grid">
+    <div class="story__text">
+      <p class="mantra" data-reveal="fade">{t.story.mantra}</p>
+      <h2 class="h2" id="story-h" data-split="lines">{t.story.title}</h2>
+      <div class="prose">
+        <p data-split="lines">{t.story.p1}</p>
+        <p data-split="lines">{t.story.p2}</p>
+        <p data-split="lines">{t.story.p3}</p>
+      </div>
+    </div>
+    <div class="story__media">
+      <div class="frame" data-reveal="clip">
+        <Picture
+          src={story}
+          formats={['avif', 'webp']}
+          widths={[480, 800, 1100]}
+          sizes="(min-width: 1024px) 30vw, 90vw"
+          alt={t.story.alt}
+          loading="lazy"
+          data-parallax="0.06"
+        />
+      </div>
+    </div>
+  </div>
+</section>

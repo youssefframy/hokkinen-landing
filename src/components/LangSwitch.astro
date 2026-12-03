@@ -1,0 +1,10 @@
+---
+import { pathFor, type Locale } from '../i18n';
+import { getCopy } from '../i18n';
+const { locale, path } = Astro.props as { locale: Locale; path: string };
+const t = getCopy(locale);
+---
+<nav class="lang" aria-label={t.a11y.language}>
+  <a href={pathFor(path, 'en')} hreflang="en" lang="en" aria-current={locale === 'en' ? 'true' : undefined}>EN</a>
+  <a href={pathFor(path, 'sv')} hreflang="sv" lang="sv" aria-current={locale === 'sv' ? 'true' : undefined}>SV</a>
+</nav>

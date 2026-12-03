@@ -1,0 +1,26 @@
+---
+interface Props {
+  href?: string;
+  as?: 'a' | 'button';
+  variant?: 'primary' | 'ghost';
+  sponsored?: boolean;
+  resonate?: boolean;
+  small?: boolean;
+  class?: string;
+  external?: boolean;
+  type?: 'button' | 'submit';
+}
+const { href, as = 'a', variant = 'primary', sponsored = false, resonate = false, small = false, external = false, type = 'button', class: cls } = Astro.props;
+const rel = sponsored ? 'sponsored noopener' : external ? 'noopener' : undefined;
+const target = external ? '_blank' : undefined;
+const cn = ['btn', `btn--${variant}`, small && 'btn--sm', cls];
+---
+{as === 'button' ? (
+  <button class:list={cn} type={type} data-resonate={resonate ? '' : undefined}>
+    <span class="btn__roll"><span class="btn__stack"><span><slot /></span><span aria-hidden="true"><slot /></span></span></span>
+  </button>
+) : (
+  <a class:list={cn} href={href} rel={rel} target={target} data-resonate={resonate ? '' : undefined} data-astro-prefetch={sponsored || external ? 'false' : undefined}>
+    <span class="btn__roll"><span class="btn__stack"><span><slot /></span><span aria-hidden="true"><slot /></span></span></span>
+  </a>
+)}

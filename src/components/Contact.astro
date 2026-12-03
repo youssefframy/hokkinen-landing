@@ -1,0 +1,66 @@
+---
+import { site } from '../data/site';
+import { getCopy, type Locale } from '../i18n';
+import Button from './Button.astro';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<section class="section contact" id="contact" data-tone="light" aria-labelledby="contact-h">
+  <div class="wrap grid contact__grid">
+    <div class="contact__text">
+      <p class="mantra" data-reveal="fade">{t.contact.mantra}</p>
+      <h2 class="h2" id="contact-h" data-split="lines">{t.contact.title}</h2>
+      <p class="prose" data-reveal="fade">{t.contact.p}</p>
+      {site.booking && <Button href={site.booking} external resonate>{t.contact.pay}</Button>}
+    </div>
+    <form class="form" method="post" action="/api/contact" data-contact novalidate
+      data-ok={t.contact.form.ok} data-error={t.contact.form.error} data-invalid={t.contact.form.invalid} data-sending={t.contact.form.sending}>
+      <div class="field">
+        <label for="c-name">{t.contact.form.name}</label>
+        <input id="c-name" name="name" type="text" autocomplete="name" required />
+      </div>
+      <div class="field">
+        <label for="c-email">{t.contact.form.email}</label>
+        <input id="c-email" name="email" type="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="c-msg">{t.contact.form.message}</label>
+        <textarea id="c-msg" name="message" rows="5" required></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+      </div>
+      <input type="hidden" name="locale" value={locale} />
+      <Button as="button" type="submit" resonate>{t.cta.send}</Button>
+      <p class="form__status" role="status" aria-live="polite" data-status></p>
+    </form>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('submit', async (e) => {
+    const form = (e.target as Element).closest<HTMLFormElement>('form[data-contact]');
+    if (!form) return;
+    e.preventDefault();
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const set = (state: string, msg: string) => { status.dataset.state = state; status.textContent = msg; };
+    const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    if (!data.name?.trim() || !data.message?.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email || '')) {
+      return set('error', form.dataset.invalid!);
+    }
+    btn.disabled = true;
+    set('sending', form.dataset.sending!);
+    try {
+      const res = await fetch(form.action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      set('ok', form.dataset.ok!);
+    } catch {
+      set('error', form.dataset.error!);
+    } finally {
+      btn.disabled = false;
+    }
+  });
+</script>

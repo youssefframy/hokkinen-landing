@@ -1,0 +1,44 @@
+// Contact endpoint (server only). Resend over fetch, no SDK. Keys come from env, never the client.
+import type { APIRoute } from 'astro';
+
+export const prerender = false;
+
+const json = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+export const POST: APIRoute = async ({ request }) => {
+  let data: Record<string, string> = {};
+  try {
+    const type = request.headers.get('content-type') || '';
+    data = type.includes('json') ? await request.json() : Object.fromEntries(await request.formData()) as Record<string, string>;
+  } catch {
+    return json({ ok: false, error: 'bad_request' }, 400);
+  }
+
+  if (data.website) return json({ ok: true }); // honeypot: pretend success, send nothing
+
+  const name = String(data.name || '').trim().slice(0, 120);
+  const email = String(data.email || '').trim().slice(0, 200);
+  const message = String(data.message || '').trim().slice(0, 5000);
+  if (!name || !message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ ok: false, error: 'invalid' }, 422);
+
+  const key = import.meta.env.RESEND_API_KEY;
+  const to = import.meta.env.CONTACT_TO;
+  const from = import.meta.env.CONTACT_FROM || 'Michael Hokkinen site <onboarding@resend.dev>';
+  if (!key || !to) return json({ ok: false, error: 'not_configured' }, 503);
+
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+    body: JSON.stringify({
+      from,
+      to: [to],
+      reply_to: email,
+      subject: `New message from ${name}`,
+      html: `<p><strong>${esc(name)}</strong> (${esc(email)}) [${esc(String(data.locale || 'en'))}]</p><p>${esc(message).replace(/\n/g, '<br>')}</p>`,
+    }),
+  });
+  if (!res.ok) return json({ ok: false, error: 'send_failed' }, 502);
+  return json({ ok: true });
+};

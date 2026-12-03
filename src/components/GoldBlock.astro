@@ -1,0 +1,15 @@
+---
+import { getCopy, type Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<section class="section gold" data-tone="gold" aria-label={`${t.gold.figure} ${t.gold.line}`}>
+  <canvas class="wave gold__wave" data-wave="flat" aria-hidden="true"></canvas>
+  <div class="wrap gold__inner">
+    <span class="gold__fig" data-split="chars" aria-hidden="true">{t.gold.figure}</span>
+    <div class="gold__copy">
+      <p class="gold__line" data-split="lines">{t.gold.line}</p>
+      <p class="gold__note" data-reveal="fade" data-delay="0.2">{t.gold.note}</p>
+    </div>
+  </div>
+</section>

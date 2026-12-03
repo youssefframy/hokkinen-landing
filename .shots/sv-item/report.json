@@ -1,0 +1,171 @@
+{
+  "url": "http://127.0.0.1:4400/sv/watch",
+  "errors": [],
+  "failed": [],
+  "desktop": {
+    "loadMs": 68,
+    "loaderMs": 1713,
+    "settledMs": 3516,
+    "vitals": {
+      "lcpMs": 344,
+      "lcpElement": "img",
+      "cls": 0.006
+    },
+    "height": 2920,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "TITTA OCH LYSSNA"
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Titta och lyssna | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    },
+    "nav": {
+      "href": "/sv/",
+      "scrollYAfter": 0,
+      "title": "Michael Hokkinen | Väck din kraft. Lev som magi."
+    },
+    "idleMotion": true,
+    "idleAt": "top"
+  },
+  "mobile": {
+    "throttled": true,
+    "loadMs": 2368,
+    "loaderMs": 3714,
+    "settledMs": 5698,
+    "vitals": {
+      "lcpMs": 2388,
+      "lcpElement": "img",
+      "cls": 0.003
+    },
+    "height": 2966,
+    "overflowX": false,
+    "offenders": [],
+    "h1": [
+      "TITTA OCH\nLYSSNA"
+    ],
+    "smallTargets": [],
+    "glHidden": [],
+    "title": "Titta och lyssna | Michael Hokkinen",
+    "glOn": false,
+    "scrollFps": {
+      "fps": 60,
+      "worstFrameMs": 17
+    }
+  },
+  "files": [
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-00-firstpaint.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-07-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-90-transition-a.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-90-transition-b.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-90-transition-c.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-91-after-nav.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/d-92-back.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/k-01-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/k-02-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/k-03-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/k-04-focus.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-01-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-01-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-02-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-02-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-03-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/h-03-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-02-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-03-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-04-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-05-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/m-06-scroll.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/r-01-hero.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv-item/r-02-mid.png"
+  ],
+  "notes": [
+    "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
+    "mobile runs at 4x CPU slowdown on slow 4G: mobile.vitals and mobile.scrollFps are the numbers that count",
+    "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
+    "settledMs: ms from navigation by which the first screen stopped changing, never before the fixed wait. null: still changing at the cap, either a long intro or continuous motion (a live shader, video); d-01-hero / m-01-hero tell which. reduced.moving: the screen was still changing 1.5 s after load with reduced motion on"
+  ],
+  "keyboard": {
+    "stops": [
+      "a \"Hoppa till innehållet\"",
+      "button \"MENY\"",
+      "a \"MICHAEL HOKKINEN\"",
+      "a \"EN\"",
+      "a \"SV\"",
+      "a \"BOKA BOKA\"",
+      "button \"Spela upp video: hej då\"",
+      "button \"Spela upp video: 25 november 2026\"",
+      "button \"Spela upp video: 24 november 2026\"",
+      "a \"YouTube\"",
+      "a \"Instagram\"",
+      "a \"TikTok\""
+    ],
+    "skipLinkFirst": false,
+    "noVisibleFocus": [],
+    "invisibleFocus": [],
+    "stuck": false
+  },
+  "hover": {
+    "targets": [
+      {
+        "shot": "h-01",
+        "label": "button \"Meny Stäng\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-02",
+        "label": "button \"Spela upp video: hej då\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-03",
+        "label": "a \"YouTube\"",
+        "interactive": true,
+        "primary": false,
+        "react": "moves",
+        "changed": [
+          "color",
+          "borderColor",
+          "textDecorationColor",
+          "backgroundSize"
+        ]
+      }
+    ],
+    "noHoverChange": [],
+    "colorOnly": [],
+    "covered": [],
+    "cursorFollower": false
+  },
+  "reduced": {
+    "hiddenText": 0,
+    "moving": false
+  },
+  "a11y": {
+    "violations": [],
+    "serious": 0,
+    "contrastNeedsReview": 13
+  }
+}

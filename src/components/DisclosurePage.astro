@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCopy, type Locale } from '../i18n';
+import { site } from '../data/site';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+const d = t.disclosurePage;
+---
+<Base locale={locale} path="/disclosure" title={`${t.meta.disclosureTitle} | ${site.name}`} description={t.meta.disclosureDescription}>
+  <section class="section" data-tone="dark">
+    <div class="wrap page-head">
+      <h1 class="display" data-split="lines" data-intro>{d.title}</h1>
+    </div>
+  </section>
+  <section class="section doc" data-tone="light">
+    <div class="wrap">
+      <h2>{d.affiliateH}</h2>
+      <p>{d.affiliateP}</p>
+      <h2>{d.medicalH}</h2>
+      <p>{d.medicalP}</p>
+      <h2>{d.creditsH}</h2>
+      <p>{d.creditsP}</p>
+      <ul>
+        {site.credits.map((c) => <li>{c.file}: <a href={c.source} rel="noopener" target="_blank">{c.author}</a>, Unsplash</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
