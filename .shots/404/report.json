@@ -1,17 +1,17 @@
 {
-  "url": "http://127.0.0.1:4400/__shoot-missing-page-1796472620090",
+  "url": "http://127.0.0.1:4400/__shoot-missing-page-1796473739260",
   "errors": [],
   "failed": [
-    "[desktop] 404 http://127.0.0.1:4400/__shoot-missing-page-1796472620090",
+    "[desktop] 404 http://127.0.0.1:4400/__shoot-missing-page-1796473739260",
     "[keyboard] 404 http://127.0.0.1:4400/sv/404",
     "[keyboard] http://127.0.0.1:4400/sv/404 net::ERR_ABORTED"
   ],
   "desktop": {
-    "loadMs": 41,
-    "loaderMs": 1711,
-    "settledMs": 3396,
+    "loadMs": 43,
+    "loaderMs": 1708,
+    "settledMs": 3393,
     "vitals": {
-      "lcpMs": 24,
+      "lcpMs": 28,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
@@ -39,9 +39,9 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1930,
-    "loaderMs": 3256,
-    "settledMs": 5143,
+    "loadMs": 1944,
+    "loaderMs": 3275,
+    "settledMs": 5181,
     "vitals": {
       "lcpMs": 3588,
       "lcpElement": "p.lede",
@@ -112,7 +112,7 @@
       "a \"MICHAEL HOKKINEN\"",
       "a \"EN\"",
       "a \"SV\"",
-      "a \"BOOK BOOK\"",
+      "a \"CONTACT CONTACT\"",
       "a \"BACK HOME BACK HOME\"",
       "(body: focus left the page)"
     ],
@@ -170,7 +170,7 @@
       },
       {
         "shot": "h-05",
-        "label": "a \"Book\"",
+        "label": "a \"Contact\"",
         "interactive": true,
         "primary": true,
         "react": "moves",

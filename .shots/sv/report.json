@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 94,
-    "loaderMs": 1711,
+    "loadMs": 163,
+    "loaderMs": 1715,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 44,
+      "lcpMs": 68,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2335,
-    "loaderMs": 3658,
+    "loadMs": 2314,
+    "loaderMs": 3639,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1176,
+      "lcpMs": 1172,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 11753,
+    "height": 11667,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -55,7 +55,7 @@
     "glOn": false,
     "scrollFps": {
       "fps": 60,
-      "worstFrameMs": 17
+      "worstFrameMs": 33
     }
   },
   "files": [
@@ -114,7 +114,7 @@
       "a \"MICHAEL HOKKINEN\"",
       "a \"EN\"",
       "a \"SV\"",
-      "a \"BOKA BOKA\"",
+      "a \"KONTAKT KONTAKT\"",
       "a \"BESTÄLL MAGIC DROPS BESTÄLL MAGIC DROPS\"",
       "a \"YOUTUBE @Michael33a ↗\"",
       "a \"INSTAGRAM Vardag och DM ↗\"",
@@ -246,6 +246,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 37
+    "contrastNeedsReview": 36
   }
 }

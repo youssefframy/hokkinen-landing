@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 102,
-    "loaderMs": 1714,
+    "loadMs": 89,
+    "loaderMs": 1711,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 48,
+      "lcpMs": 40,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
@@ -36,14 +36,14 @@
   "mobile": {
     "throttled": true,
     "loadMs": 2355,
-    "loaderMs": 3692,
+    "loaderMs": 3694,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1172,
+      "lcpMs": 1164,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 11664,
+    "height": 11579,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -114,7 +114,7 @@
       "a \"MICHAEL HOKKINEN\"",
       "a \"EN\"",
       "a \"SV\"",
-      "a \"BOOK BOOK\"",
+      "a \"CONTACT CONTACT\"",
       "a \"ORDER MAGIC DROPS ORDER MAGIC DROPS\"",
       "a \"YOUTUBE @Michael33a ↗\"",
       "a \"INSTAGRAM Daily life and DMs ↗\"",
@@ -246,6 +246,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 37
+    "contrastNeedsReview": 36
   }
 }

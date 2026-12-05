@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 43,
-    "loaderMs": 1711,
-    "settledMs": 3432,
+    "loadMs": 200,
+    "loaderMs": 1735,
+    "settledMs": 3456,
     "vitals": {
-      "lcpMs": 28,
+      "lcpMs": 124,
       "lcpElement": "p",
       "cls": 0.006
     },
@@ -35,11 +35,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1959,
-    "loaderMs": 3274,
+    "loadMs": 1938,
+    "loaderMs": 3273,
     "settledMs": 5190,
     "vitals": {
-      "lcpMs": 1088,
+      "lcpMs": 1084,
       "lcpElement": "p",
       "cls": 0.003
     },
@@ -104,7 +104,7 @@
       "a \"MICHAEL HOKKINEN\"",
       "a \"EN\"",
       "a \"SV\"",
-      "a \"BOOK BOOK\"",
+      "a \"CONTACT CONTACT\"",
       "a \"Joshua Earle\"",
       "a \"YouTube\"",
       "a \"Instagram\"",

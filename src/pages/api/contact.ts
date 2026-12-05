@@ -23,9 +23,11 @@ export const POST: APIRoute = async ({ request }) => {
   const message = String(data.message || '').trim().slice(0, 5000);
   if (!name || !message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ ok: false, error: 'invalid' }, 422);
 
-  const key = import.meta.env.RESEND_API_KEY;
-  const to = import.meta.env.CONTACT_TO || 'Michael@hokkinen.com';
-  const from = import.meta.env.CONTACT_FROM || 'Michael Hokkinen site <onboarding@resend.dev>';
+  // Server-only secrets. process.env covers Vercel's runtime env; import.meta.env covers local `.env` in dev.
+  const env = (k: string): string | undefined => (typeof process !== 'undefined' ? process.env[k] : undefined) || (import.meta.env as Record<string, string | undefined>)[k];
+  const key = env('RESEND_API_KEY');
+  const to = env('CONTACT_TO') || 'Michael@hokkinen.com';
+  const from = env('CONTACT_FROM') || 'Michael Hokkinen site <onboarding@resend.dev>';
   if (!key || !to) return json({ ok: false, error: 'not_configured' }, 503);
 
   const res = await fetch('https://api.resend.com/emails', {
@@ -39,6 +41,10 @@ export const POST: APIRoute = async ({ request }) => {
       html: `<p><strong>${esc(name)}</strong> (${esc(email)}) [${esc(String(data.locale || 'en'))}]</p><p>${esc(message).replace(/\n/g, '<br>')}</p>`,
     }),
   });
-  if (!res.ok) return json({ ok: false, error: 'send_failed' }, 502);
+  if (!res.ok) {
+    // Visible in Vercel function logs. Never logs the key or the message body.
+    console.error('[contact] Resend rejected the email:', res.status, (await res.text().catch(() => '')).slice(0, 300));
+    return json({ ok: false, error: 'send_failed' }, 502);
+  }
   return json({ ok: true });
 };

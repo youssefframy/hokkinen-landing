@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 47,
-    "loaderMs": 1725,
-    "settledMs": 3438,
+    "loadMs": 121,
+    "loaderMs": 1716,
+    "settledMs": 3456,
     "vitals": {
-      "lcpMs": 32,
+      "lcpMs": 100,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
@@ -35,11 +35,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1945,
-    "loaderMs": 3274,
-    "settledMs": 5185,
+    "loadMs": 1937,
+    "loaderMs": 3257,
+    "settledMs": 5190,
     "vitals": {
-      "lcpMs": 1092,
+      "lcpMs": 1088,
       "lcpElement": "p",
       "cls": 0.003
     },
@@ -104,7 +104,7 @@
       "a \"MICHAEL HOKKINEN\"",
       "a \"EN\"",
       "a \"SV\"",
-      "a \"BOKA BOKA\"",
+      "a \"KONTAKT KONTAKT\"",
       "a \"Joshua Earle\"",
       "a \"YouTube\"",
       "a \"Instagram\"",
