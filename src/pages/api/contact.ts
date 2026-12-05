@@ -38,7 +38,8 @@ async function handle(request: Request): Promise<Response> {
   const env = (k: string): string | undefined => (typeof process !== 'undefined' ? process.env[k] : undefined) || (import.meta.env as Record<string, string | undefined>)[k];
   const key = env('RESEND_API_KEY');
   const to = env('CONTACT_TO') || 'Michael@hokkinen.com';
-  const from = env('CONTACT_FROM') || 'Michael Hokkinen site <onboarding@resend.dev>';
+  // Default sender uses the verified hokkinen.com domain. (onboarding@resend.dev only delivers to the Resend account owner.)
+  const from = env('CONTACT_FROM') || 'Michael Hokkinen <contact@hokkinen.com>';
   if (!key || !to) return json({ ok: false, error: 'not_configured' }, 503);
 
   const res = await fetch('https://api.resend.com/emails', {
@@ -48,8 +49,9 @@ async function handle(request: Request): Promise<Response> {
       from,
       to: [to],
       reply_to: email,
-      subject: `New message from ${name}`,
-      html: `<p><strong>${esc(name)}</strong> (${esc(email)}) [${esc(String(data.locale || 'en'))}]</p><p>${esc(message).replace(/\n/g, '<br>')}</p>`,
+      subject: `New message from ${name.replace(/[\r\n]+/g, ' ')} (${email})`,
+      html: `<p><strong>${esc(name)}</strong><br><a href="mailto:${esc(email)}">${esc(email)}</a><br><small>Language: ${esc(String(data.locale || 'en'))}</small></p><hr><p>${esc(message).replace(/\n/g, '<br>')}</p><hr><p><small>Press Reply to answer ${esc(name)} directly.</small></p>`,
+      text: `${name} <${email}>\nLanguage: ${String(data.locale || 'en')}\n\n${message}\n\n(Press Reply to answer ${name} directly.)`,
     }),
   });
   if (!res.ok) {

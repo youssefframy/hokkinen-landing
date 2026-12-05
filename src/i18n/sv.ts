@@ -136,7 +136,10 @@ export const sv: Copy = {
       sending: 'Skickar',
       ok: 'Mottaget. Jag svarar snart.',
       error: 'Det gick inte att skicka. Försök igen om en stund.',
-      invalid: 'Fyll i alla fält med en giltig e-postadress.',
+      invalid: 'Fyll i alla fält.',
+      emailInvalid: 'Ange en giltig e-postadress så att jag kan svara.',
+      required: 'Alla fält är obligatoriska.',
+      emailHint: 'Så att jag kan svara dig.',
     },
   },
   footer: {

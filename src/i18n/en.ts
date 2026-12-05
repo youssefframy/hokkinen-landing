@@ -135,7 +135,10 @@ export const en = {
       sending: 'Sending',
       ok: 'Got it. I will reply soon.',
       error: 'That did not send. Try again in a moment.',
-      invalid: 'Please fill in every field with a valid email.',
+      invalid: 'Please fill in every field.',
+      emailInvalid: 'Please enter a valid email address so I can reply.',
+      required: 'All fields are required.',
+      emailHint: 'So I can reply to you.',
     },
   },
   footer: {

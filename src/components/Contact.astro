@@ -13,18 +13,21 @@ const t = getCopy(locale);
       <p class="prose" data-reveal="fade">{t.contact.p}</p>
     </div>
     <form class="form" method="post" action="/api/contact" data-contact data-astro-reload novalidate
-      data-ok={t.contact.form.ok} data-error={t.contact.form.error} data-invalid={t.contact.form.invalid} data-sending={t.contact.form.sending}>
+      data-ok={t.contact.form.ok} data-error={t.contact.form.error} data-invalid={t.contact.form.invalid}
+      data-email-invalid={t.contact.form.emailInvalid} data-sending={t.contact.form.sending}>
+      <p class="form__note">{t.contact.form.required}</p>
       <div class="field">
-        <label for="c-name">{t.contact.form.name}</label>
-        <input id="c-name" name="name" type="text" autocomplete="name" required />
+        <label for="c-name">{t.contact.form.name} <span class="req" aria-hidden="true">*</span></label>
+        <input id="c-name" name="name" type="text" autocomplete="name" required aria-required="true" maxlength="120" />
       </div>
       <div class="field">
-        <label for="c-email">{t.contact.form.email}</label>
-        <input id="c-email" name="email" type="email" autocomplete="email" required />
+        <label for="c-email">{t.contact.form.email} <span class="req" aria-hidden="true">*</span></label>
+        <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="c-email-hint" maxlength="200" />
+        <span class="field__hint" id="c-email-hint">{t.contact.form.emailHint}</span>
       </div>
       <div class="field">
-        <label for="c-msg">{t.contact.form.message}</label>
-        <textarea id="c-msg" name="message" rows="5" required></textarea>
+        <label for="c-msg">{t.contact.form.message} <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="c-msg" name="message" rows="5" required aria-required="true" maxlength="5000"></textarea>
       </div>
       <div class="hp" aria-hidden="true">
         <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
@@ -37,6 +40,14 @@ const t = getCopy(locale);
 </section>
 
 <script>
+  const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+  // clear the error marker as soon as the visitor edits the field again
+  document.addEventListener('input', (e) => {
+    const el = e.target as HTMLElement;
+    if (el.closest('form[data-contact]')) el.removeAttribute('aria-invalid');
+  });
+
   document.addEventListener('submit', async (e) => {
     const form = (e.target as Element).closest<HTMLFormElement>('form[data-contact]');
     if (!form) return;
@@ -45,9 +56,24 @@ const t = getCopy(locale);
     const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
     const set = (state: string, msg: string) => { status.dataset.state = state; status.textContent = msg; };
     const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
-    if (!data.name?.trim() || !data.message?.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email || '')) {
-      return set('error', form.dataset.invalid!);
+
+    // every field is mandatory; the email must look like a real address so Michael can reply
+    const name = form.elements.namedItem('name') as HTMLInputElement;
+    const email = form.elements.namedItem('email') as HTMLInputElement;
+    const message = form.elements.namedItem('message') as HTMLTextAreaElement;
+    const problems: [HTMLElement, string][] = [];
+    if (!data.name?.trim()) problems.push([name, form.dataset.invalid!]);
+    if (!data.email?.trim()) problems.push([email, form.dataset.invalid!]);
+    else if (!EMAIL.test(data.email.trim())) problems.push([email, form.dataset.emailInvalid!]);
+    if (!data.message?.trim()) problems.push([message, form.dataset.invalid!]);
+    [name, email, message].forEach((el) => el.removeAttribute('aria-invalid'));
+    if (problems.length) {
+      problems.forEach(([el]) => el.setAttribute('aria-invalid', 'true'));
+      set('error', problems[0][1]);
+      problems[0][0].focus();
+      return;
     }
+
     btn.disabled = true;
     set('sending', form.dataset.sending!);
     try {

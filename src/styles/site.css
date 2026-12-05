@@ -409,3 +409,9 @@ html.past-hero .hdr__cta:hover { color: var(--midnight); }
 .perk span { color: var(--sub); }
 .hero .perk span { color: var(--bone); opacity: 0.85; }
 @media (max-width: 767px) { .hero__ctas .cta-col { width: 100%; } }
+
+/* contact form: required markers, hint, invalid state */
+.form__note { font-size: var(--t-s); color: var(--sub); }
+.req { color: var(--fg); font-weight: 700; }
+.field__hint { font-size: var(--t-xs); color: var(--sub); }
+.field input[aria-invalid='true'], .field textarea[aria-invalid='true'] { border-width: 2px; border-style: dashed; padding: calc(0.9rem - 1px) calc(1rem - 1px); }
