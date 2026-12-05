@@ -20,8 +20,7 @@ export const sv: Copy = {
     contact: 'Kontakt',
     disclosure: 'Information om länkar',
   },
-  cta: { book: 'Boka en session', bookShort: 'Boka', pick: 'Välj en tid', order: 'Beställ Clean Slate', listen: 'Lyssna', send: 'Skicka meddelande', home: 'Tillbaka hem' },
-  disclosure: 'Jag får en provision om du köper via min länk.',
+  cta: { book: 'Boka en session', bookShort: 'Boka', pick: 'Välj en tid', order: 'Beställ Magic Drops', listen: 'Lyssna', send: 'Skicka meddelande', home: 'Tillbaka hem' },
   hero: {
     mantra: 'Väck din kraft.',
     first: 'Michael',
@@ -63,14 +62,57 @@ export const sv: Copy = {
     kicker: 'Vad jag tar',
     intro: 'Det här är den jag använder själv. Det här är mina anteckningar, inte medicinska råd.',
     // PLACEHOLDER: bekräfta raden med Michael.
-    name: 'Clean Slate',
-    line: 'Där mina trettio dagar började. Det är den första i min rutin.',
+    name: 'Magic Drops',
+    line: 'En del av min dagliga rutin. Jag håller det enkelt.',
   },
   transformations: {
     mantra: 'Lita på din plan.',
     title: 'Förvandlingar',
-    intro: 'Med deras egna ord.',
-    note: 'Individuella upplevelser. Inte medicinska råd.',
+    intro: 'Verkliga människor. Verkliga upplevelser.',
+    before: 'Före',
+    after: 'Efter',
+    note: 'Individuella upplevelser. Resultaten varierar. Inte medicinska råd.',
+    more: 'Fler förvandlingar',
+    carousel: { label: 'Före- och efterbilder', prev: 'Föregående', next: 'Nästa', pause: 'Pausa', play: 'Spela', slide: '{n} av {total}' },
+    closing: { big: 'Och många fler på väg.', ask: 'Vad väntar du på?' },
+    // Berättelser från Michael. Ordningen matchar storyMedia i src/data/transformations.ts.
+    stories: [
+      {
+        title: '60 dagar med Magic Drops. Hans historia.',
+        lines: [
+          'I flera år har hudproblem varit en del av hans liv.',
+          'Han bestämde sig för att prova något annorlunda och började använda dropparna dagligen.',
+          'Efter 60 dagar märkte han en synlig förbättring av sin hud.',
+          'Gud skapar inget problem utan en lösning.',
+        ],
+        tagline: 'En verklig person. En verklig upplevelse. 60 dagar.',
+      },
+      {
+        title: '10 dagar. En märkbar skillnad.',
+        lines: [
+          'Min personliga erfarenhet av Magic Drops.',
+          'Jag har kämpat med hudproblem, särskilt vid hårfästet och bakom öronen.',
+          'Jag bestämde mig för att prova Magic Drops och dokumentera min upplevelse.',
+          'Något jag märkte överraskade mig.',
+          'Redan under de första 10 dagarna hade hudproblemen bakom öronen och i hårbotten förbättrats synligt.',
+          'Efter 30 dagar fortsatte jag att märka positiva förändringar.',
+          'Jag delar min personliga erfarenhet eftersom jag tror på att vara öppen med vad jag provar och vilka resultat jag får.',
+        ],
+        tagline: '30 dagar. Min resa. Min upplevelse.',
+        cta: { lead: 'Vill du prova själv?', link: 'Köp via min länk', tail: 'och få GRATIS personlig vägledning av mig!' },
+        small: 'Individuella upplevelser och resultat kan variera.',
+      },
+      {
+        title: '2 månader. En synlig förändring.',
+        lines: [
+          'Ett föräldraperspektiv och ett barns resa.',
+          'Barnet hade synliga hudproblem på foten och benet.',
+          'Efter 2 månaders användning av dropparna märkte familjen en synlig skillnad i huden.',
+          'Varje resa är olika, men det är uppmuntrande att se förändringar som dessa.',
+        ],
+        tagline: 'En verklig upplevelse. 2 månader. En familjs berättelse.',
+      },
+    ],
   },
   listen: {
     mantra: 'Lev som magi.',
@@ -107,7 +149,7 @@ export const sv: Copy = {
   disclosurePage: {
     title: 'Information om länkar',
     affiliateH: 'Affiliatelänkar',
-    affiliateP: 'Vissa länkar på den här sidan går till The ROOT Brands via min personliga värvningslänk. Jag får en provision om du köper via min länk. Det påverkar inte priset du betalar.',
+    affiliateP: 'Vissa länkar på den här sidan går till The ROOT Brands via min personliga värvningslänk. Det påverkar inte priset du betalar.',
     medicalH: 'Inte medicinska råd',
     medicalP: 'Jag delar min egen erfarenhet. Jag påstår inte att något jag tar behandlar, botar eller förebygger ett tillstånd, och inget här ersätter råd från en läkare. Om du tar medicin eller har ett hälsotillstånd, prata med en kvalificerad yrkesperson först.',
     creditsH: 'Fotokrediter',

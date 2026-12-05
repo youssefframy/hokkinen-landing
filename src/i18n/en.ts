@@ -19,8 +19,7 @@ export const en = {
     contact: 'Contact',
     disclosure: 'Disclosure',
   },
-  cta: { book: 'Book a session', bookShort: 'Book', pick: 'Pick a time', order: 'Order Clean Slate', listen: 'Listen', send: 'Send message', home: 'Back home' },
-  disclosure: 'I earn a commission if you buy through my link.',
+  cta: { book: 'Book a session', bookShort: 'Book', pick: 'Pick a time', order: 'Order Magic Drops', listen: 'Listen', send: 'Send message', home: 'Back home' },
   hero: {
     mantra: 'Awaken your power.',
     first: 'Michael',
@@ -62,14 +61,57 @@ export const en = {
     kicker: 'What I take',
     intro: 'This is the one I use myself. These are my notes, not medical advice.',
     // PLACEHOLDER: confirm this line with Michael.
-    name: 'Clean Slate',
-    line: 'Where my thirty days began. It is the first one in my routine.',
+    name: 'Magic Drops',
+    line: 'Part of my daily routine. I keep it simple.',
   },
   transformations: {
     mantra: 'Trust your plan.',
     title: 'Transformations',
-    intro: 'In their own words.',
-    note: 'Individual experiences. Not medical advice.',
+    intro: 'Real people. Real experiences.',
+    before: 'Before',
+    after: 'After',
+    note: 'Individual experiences. Results vary. Not medical advice.',
+    more: 'More transformations',
+    carousel: { label: 'Before and after photos', prev: 'Previous', next: 'Next', pause: 'Pause', play: 'Play', slide: '{n} of {total}' },
+    closing: { big: 'And many more to come.', ask: 'What are you waiting for?' },
+    // Stories supplied by Michael. Order matches storyMedia in src/data/transformations.ts.
+    stories: [
+      {
+        title: '60 days with Magic Drops. His story.',
+        lines: [
+          'For years, skin issues had been part of his life.',
+          'He decided to try something different and started using the drops daily.',
+          'After 60 days, he noticed a visible improvement in his skin.',
+          'God does not create a problem without a solution.',
+        ],
+        tagline: 'Real person. Real experience. 60 days.',
+      },
+      {
+        title: '10 days. A noticeable difference.',
+        lines: [
+          'My personal experience with Magic Drops.',
+          'I have struggled with skin issues, especially around my hairline and behind my ears.',
+          'I decided to try Magic Drops and document my experience.',
+          'Something I noticed surprised me.',
+          'Within the first 10 days, the skin issues behind my ears and on my scalp had visibly improved.',
+          'After 30 days, I continued to notice positive changes.',
+          'I am sharing my personal experience because I believe in being open about what I try and the results I experience.',
+        ],
+        tagline: '30 days. My journey. My experience.',
+        cta: { lead: 'Want to try them yourself?', link: 'Purchase through my link', tail: 'and get FREE personal guidance from me!' },
+        small: 'Individual experiences and results may vary.',
+      },
+      {
+        title: '2 months. A visible change.',
+        lines: [
+          "A parent's story and a child's journey.",
+          'This child had been experiencing visible skin issues on their foot and leg.',
+          'After 2 months of using the drops, the family noticed a visible difference in the skin.',
+          'Every journey is different, but seeing changes like this is encouraging.',
+        ],
+        tagline: "Real experience. 2 months. One family's story.",
+      },
+    ],
   },
   listen: {
     mantra: 'Live like magic.',
@@ -106,7 +148,7 @@ export const en = {
   disclosurePage: {
     title: 'Disclosure',
     affiliateH: 'Affiliate links',
-    affiliateP: 'Some links on this site go to The ROOT Brands through my personal referral link. I earn a commission if you buy through my link. It does not change the price you pay.',
+    affiliateP: 'Some links on this site go to The ROOT Brands through my personal referral link. It does not change the price you pay.',
     medicalH: 'Not medical advice',
     medicalP: 'I share my own experience. I do not claim that anything I take treats, cures or prevents a condition, and nothing here replaces advice from a doctor. If you take medication or have a health condition, talk to a qualified professional first.',
     creditsH: 'Photography credits',

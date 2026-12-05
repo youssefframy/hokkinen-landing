@@ -3,15 +3,15 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 48,
-    "loaderMs": 1712,
-    "settledMs": 3419,
+    "loadMs": 39,
+    "loaderMs": 1716,
+    "settledMs": 3418,
     "vitals": {
-      "lcpMs": 32,
+      "lcpMs": 28,
       "lcpElement": "p",
       "cls": 0.006
     },
-    "height": 2197,
+    "height": 2167,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1944,
-    "loaderMs": 3272,
-    "settledMs": 5209,
+    "loadMs": 1974,
+    "loaderMs": 3311,
+    "settledMs": 5221,
     "vitals": {
-      "lcpMs": 1056,
+      "lcpMs": 1220,
       "lcpElement": "p",
       "cls": 0.003
     },
-    "height": 1814,
+    "height": 1750,
     "overflowX": false,
     "offenders": [],
     "h1": [

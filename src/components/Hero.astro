@@ -2,14 +2,11 @@
 import { Picture } from 'astro:assets';
 import hero from '../assets/photos/hero.jpg';
 import { site } from '../data/site';
-import { getCopy, pathFor, type Locale } from '../i18n';
+import { getCopy, type Locale } from '../i18n';
 import Button from './Button.astro';
-import Disclosure from './Disclosure.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
-const home = pathFor('/', locale);
-const book = site.booking;
 ---
 <section class="hero" data-tone="dark" id="top">
   <div class="hero__media">
@@ -39,12 +36,7 @@ const book = site.booking;
     <div class="hero__foot">
       <p class="lede hero__sub" data-split="lines" data-intro data-delay="0.5">{t.hero.sub}</p>
       <div class="hero__ctas" data-reveal="up" data-intro data-delay="0.7">
-        <Button href={book} external resonate>{t.cta.book}</Button>
-        <div class="cta-col">
-          <Button href={site.cleanSlateUrl} variant="ghost" sponsored resonate>{t.cta.order}</Button>
-          <Disclosure locale={locale} />
-        </div>
-        <Button href="#listen" variant="ghost" resonate>{t.cta.listen}</Button>
+        <Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button>
       </div>
     </div>
   </div>

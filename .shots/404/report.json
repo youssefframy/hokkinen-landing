@@ -1,15 +1,15 @@
 {
-  "url": "http://127.0.0.1:4400/__shoot-missing-page-1796373180760",
+  "url": "http://127.0.0.1:4400/__shoot-missing-page-1796470598334",
   "errors": [],
   "failed": [
-    "[desktop] 404 http://127.0.0.1:4400/__shoot-missing-page-1796373180760",
+    "[desktop] 404 http://127.0.0.1:4400/__shoot-missing-page-1796470598334",
     "[keyboard] 404 http://127.0.0.1:4400/sv/404",
     "[keyboard] http://127.0.0.1:4400/sv/404 net::ERR_ABORTED"
   ],
   "desktop": {
-    "loadMs": 48,
-    "loaderMs": 1710,
-    "settledMs": 3433,
+    "loadMs": 38,
+    "loaderMs": 1713,
+    "settledMs": 3412,
     "vitals": {
       "lcpMs": 28,
       "lcpElement": "span.loader__count",
@@ -39,11 +39,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1924,
-    "loaderMs": 3243,
-    "settledMs": 5152,
+    "loadMs": 1931,
+    "loaderMs": 3256,
+    "settledMs": 5163,
     "vitals": {
-      "lcpMs": 3572,
+      "lcpMs": 3584,
       "lcpElement": "p.lede",
       "cls": 0.003
     },

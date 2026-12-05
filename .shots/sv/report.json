@@ -3,15 +3,15 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 72,
-    "loaderMs": 1728,
+    "loadMs": 75,
+    "loaderMs": 1725,
     "settledMs": null,
     "vitals": {
       "lcpMs": 36,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 8335,
+    "height": 12392,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2243,
-    "loaderMs": 3574,
+    "loadMs": 2318,
+    "loaderMs": 3656,
     "settledMs": null,
     "vitals": {
       "lcpMs": 1112,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 7474,
+    "height": 11105,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -86,6 +86,8 @@
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-04-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-05-rest.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-05-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-01-hero.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-02-scroll.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-03-scroll.png",
@@ -109,12 +111,12 @@
       "a \"EN\"",
       "a \"SV\"",
       "a \"BOKA BOKA\"",
-      "a \"BOKA EN SESSION BOKA EN SESSION\"",
-      "a \"BESTÄLL CLEAN SLATE BESTÄLL CLEAN SLATE\"",
-      "a \"LYSSNA LYSSNA\"",
+      "a \"BESTÄLL MAGIC DROPS BESTÄLL MAGIC DROPS\"",
       "a \"YOUTUBE @Michael33a ↗\"",
       "a \"INSTAGRAM Vardag och DM ↗\"",
-      "a \"TIKTOK Kort och ärligt ↗\""
+      "a \"TIKTOK Kort och ärligt ↗\"",
+      "a \"THE MICHAEL SHOW Podcast på Spotify ↗\"",
+      "a \"FACEBOOK Community ↗\""
     ],
     "skipLinkFirst": false,
     "noVisibleFocus": [],
@@ -135,6 +137,35 @@
       },
       {
         "shot": "h-02",
+        "label": "button \"←\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "color",
+          "backgroundColor",
+          "textDecorationColor",
+          "backgroundPosition",
+          "transform",
+          "borderColor"
+        ]
+      },
+      {
+        "shot": "h-03",
+        "label": "button \"Pausa\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "color",
+          "backgroundColor",
+          "textDecorationColor",
+          "backgroundPosition",
+          "borderColor"
+        ]
+      },
+      {
+        "shot": "h-04",
         "label": "button \"Skicka meddelande\"",
         "interactive": true,
         "primary": true,
@@ -148,8 +179,8 @@
         ]
       },
       {
-        "shot": "h-03",
-        "label": "a \"Boka en session\"",
+        "shot": "h-05",
+        "label": "a \"Beställ Magic Drops\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
@@ -160,21 +191,7 @@
         ]
       },
       {
-        "shot": "h-04",
-        "label": "a \"Beställ Clean Slate\"",
-        "interactive": true,
-        "primary": true,
-        "react": "moves",
-        "changed": [
-          "color",
-          "textDecorationColor",
-          "borderColor",
-          "transform",
-          "opacity"
-        ]
-      },
-      {
-        "shot": "h-05",
+        "shot": "h-06",
         "label": "a \"YouTube @Michael33a\"",
         "interactive": true,
         "primary": false,
@@ -200,6 +217,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 33
+    "contrastNeedsReview": 31
   }
 }

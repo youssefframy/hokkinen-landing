@@ -2,7 +2,6 @@
 import { site } from '../data/site';
 import { getCopy, type Locale } from '../i18n';
 import Button from './Button.astro';
-import Disclosure from './Disclosure.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
@@ -15,8 +14,7 @@ const t = getCopy(locale);
     <div class="grid take__row">
       <p class="lede take__line" data-split="lines">{t.take.line}</p>
       <div class="cta-col take__cta" data-reveal="up">
-        <Button href={site.cleanSlateUrl} sponsored resonate>{t.cta.order}</Button>
-        <Disclosure locale={locale} />
+        <Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button>
       </div>
     </div>
     <p class="take__note" data-reveal="fade">{t.take.intro}</p>

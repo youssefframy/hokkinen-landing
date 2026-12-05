@@ -6,10 +6,10 @@ export const site = {
   url: 'https://michaelhokkinen.com', // PLACEHOLDER: set the real domain (also in astro.config.mjs)
   // "Book a session" opens his Calendly page.
   booking: env.PUBLIC_BOOKING_URL || 'https://calendly.com/mhokkinen',
-  // The one product link (his ROOT Brands referral). PLACEHOLDER: swap for the exact Clean Slate page with his referral.
-  cleanSlateUrl: env.PUBLIC_CLEAN_SLATE_URL || env.PUBLIC_REFERRAL_URL || 'https://therootbrands.com/apps/ref/michaelsh',
+  // The one product link: Magic Drops, his ROOT Brands referral.
+  productUrl: env.PUBLIC_PRODUCT_URL || 'https://therootbrands.com/collections/wellness?ref=michaelsh',
   spotifyShowId: env.PUBLIC_SPOTIFY_SHOW_ID || '6WanSeNRaLxVmKKw8eVgXC',
-  email: env.PUBLIC_CONTACT_EMAIL || '',
+  email: env.PUBLIC_CONTACT_EMAIL || 'Michael@hokkinen.com',
   links: {
     youtube: { href: 'https://www.youtube.com/@Michael33a' },
     podcast: { href: `https://open.spotify.com/show/${env.PUBLIC_SPOTIFY_SHOW_ID || '6WanSeNRaLxVmKKw8eVgXC'}` },

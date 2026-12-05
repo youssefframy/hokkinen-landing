@@ -1,0 +1,154 @@
+---
+import { Picture } from 'astro:assets';
+import { storyMedia, carouselPairs } from '../data/transformations';
+import { site } from '../data/site';
+import { getCopy, type Locale } from '../i18n';
+import Button from './Button.astro';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+const sizes = '(min-width: 1024px) 22vw, 44vw';
+---
+<section class="section voices" id="transformations" data-tone="light" aria-labelledby="voices-h">
+  <div class="wrap">
+    <p class="mantra" data-reveal="fade">{t.transformations.mantra}</p>
+    <h2 class="h2" id="voices-h" data-split="lines">{t.transformations.title}</h2>
+    <p class="lede voices__intro" data-reveal="fade">{t.transformations.intro}</p>
+
+    <ol class="stories">
+      {t.transformations.stories.map((story, i) => (
+        <li class="story-row">
+          <div class="story-row__text">
+            <h3 class="story-row__title" data-split="lines">{story.title}</h3>
+            <div class="story-row__body" data-reveal="fade">
+              {story.lines.map((line) => <p>{line}</p>)}
+              <p class="story-row__tag">{story.tagline}</p>
+              {story.cta && (
+                <p class="story-row__cta">
+                  {story.cta.lead}{' '}
+                  <a href={site.productUrl} rel="sponsored noopener" data-astro-prefetch="false">{story.cta.link}</a>{' '}
+                  {story.cta.tail}
+                </p>
+              )}
+              {story.small && <p class="story-row__small">{story.small}</p>}
+            </div>
+          </div>
+          <div class="story-row__media" data-reveal="up">
+            {storyMedia[i].map((pair) => (
+              <div class="ba__imgs">
+                <figure class="ba__fig">
+                  <Picture src={pair.before} formats={['avif', 'webp']} widths={[400, 700, 1000]} sizes={sizes} alt={`${t.transformations.before}: ${story.title}`} loading="lazy" />
+                  <figcaption class="ba__tag">{t.transformations.before}</figcaption>
+                </figure>
+                <figure class="ba__fig">
+                  <Picture src={pair.after} formats={['avif', 'webp']} widths={[400, 700, 1000]} sizes={sizes} alt={`${t.transformations.after}: ${story.title}`} loading="lazy" />
+                  <figcaption class="ba__tag ba__tag--after">{t.transformations.after}</figcaption>
+                </figure>
+              </div>
+            ))}
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <div class="carousel" data-carousel role="group" aria-roledescription="carousel" aria-label={t.transformations.carousel.label}
+      data-label-pause={t.transformations.carousel.pause} data-label-play={t.transformations.carousel.play}>
+      <div class="carousel__head">
+        <h3 class="story-row__title">{t.transformations.more}</h3>
+        <div class="carousel__ctrl">
+          <button class="carousel__btn" type="button" data-prev aria-label={t.transformations.carousel.prev}>←</button>
+          <p class="carousel__count" aria-live="off"><span data-current>1</span> / {carouselPairs.length}</p>
+          <button class="carousel__btn carousel__btn--pause" type="button" data-toggle aria-pressed="false">{t.transformations.carousel.pause}</button>
+          <button class="carousel__btn" type="button" data-next aria-label={t.transformations.carousel.next}>→</button>
+        </div>
+      </div>
+      <div class="carousel__track" data-track role="group" tabindex="0" aria-label={t.transformations.carousel.label}>
+        {carouselPairs.map((pair, i) => (
+          <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label={t.transformations.carousel.slide.replace('{n}', String(i + 1)).replace('{total}', String(carouselPairs.length))}>
+            <div class="ba__imgs">
+              <figure class="ba__fig">
+                <Picture src={pair.before} formats={['avif', 'webp']} widths={[400, 700]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.before} ${i + 1}`} loading="lazy" />
+                <figcaption class="ba__tag">{t.transformations.before}</figcaption>
+              </figure>
+              <figure class="ba__fig">
+                <Picture src={pair.after} formats={['avif', 'webp']} widths={[400, 700]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.after} ${i + 1}`} loading="lazy" />
+                <figcaption class="ba__tag ba__tag--after">{t.transformations.after}</figcaption>
+              </figure>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div class="closing">
+      <p class="closing__big" data-split="lines">{t.transformations.closing.big}</p>
+      <p class="closing__ask" data-reveal="fade">{t.transformations.closing.ask}</p>
+      <div data-reveal="up"><Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button></div>
+    </div>
+    <p class="voices__note">{t.transformations.note}</p>
+  </div>
+</section>
+
+<script>
+  import { gsap } from 'gsap';
+  import { onPage, prefersReducedMotion } from '../engine';
+
+  // Infinite carousel: next on the last slide returns to slide 1, previous on slide 1 jumps to the last.
+  // Autoplay (off under reduced motion) pauses on hover, focus and touch, and has a visible pause button.
+  onPage(() => {
+    const root = document.querySelector<HTMLElement>('[data-carousel]');
+    const track = root?.querySelector<HTMLElement>('[data-track]');
+    if (!root || !track) return;
+    const slides = [...track.children] as HTMLElement[];
+    const current = root.querySelector<HTMLElement>('[data-current]')!;
+    const toggle = root.querySelector<HTMLButtonElement>('[data-toggle]')!;
+    const reduced = prefersReducedMotion();
+    let index = 0, userPaused = reduced, hold = false;
+    const behavior: ScrollBehavior = reduced ? 'auto' : 'smooth';
+
+    const go = (i: number) => {
+      index = (i + slides.length) % slides.length; // wraps both ways
+      track.scrollTo({ left: slides[index].offsetLeft - slides[0].offsetLeft, behavior });
+      current.textContent = String(index + 1);
+    };
+    // keep the counter honest when the visitor swipes or scrolls the track by hand
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const x = track.scrollLeft + slides[0].offsetLeft;
+        let best = 0, dist = Infinity;
+        slides.forEach((s, k) => { const d = Math.abs(s.offsetLeft - x); if (d < dist) { dist = d; best = k; } });
+        index = best; current.textContent = String(best + 1);
+      });
+    };
+    track.addEventListener('scroll', onScroll, { passive: true });
+
+    root.querySelector('[data-prev]')!.addEventListener('click', () => go(index - 1));
+    root.querySelector('[data-next]')!.addEventListener('click', () => go(index + 1));
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+    });
+
+    const setPaused = (p: boolean) => {
+      userPaused = p;
+      toggle.setAttribute('aria-pressed', String(p));
+      toggle.textContent = p ? root.dataset.labelPlay! : root.dataset.labelPause!;
+    };
+    setPaused(userPaused);
+    toggle.addEventListener('click', () => setPaused(!userPaused));
+    if (reduced) toggle.hidden = true;
+
+    const hover = (on: boolean) => () => { hold = on; };
+    for (const ev of ['pointerenter', 'focusin', 'touchstart']) root.addEventListener(ev, hover(true), { passive: true });
+    for (const ev of ['pointerleave', 'focusout', 'touchend']) root.addEventListener(ev, hover(false), { passive: true });
+
+    // one clock: gsap's ticker drives the autoplay, not a separate timer
+    const tick = gsap.delayedCall(4.5, function again() {
+      if (!userPaused && !hold && !document.hidden) go(index + 1);
+      tick.restart(true);
+    });
+    return () => { tick.kill(); track.removeEventListener('scroll', onScroll); };
+  });
+</script>

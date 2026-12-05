@@ -1,7 +1,6 @@
 ---
 import { site } from '../data/site';
 import { getCopy, pathFor, type Locale } from '../i18n';
-import Disclosure from './Disclosure.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
@@ -31,7 +30,6 @@ const social = [
         <a class="flink" href={pathFor('/disclosure', locale)}>{t.footer.disclosure}</a>
       </nav>
       <div class="footer__col footer__col--c">
-        <Disclosure locale={locale} />
         <p class="footer__legal">{t.footer.medical}</p>
       </div>
     </div>

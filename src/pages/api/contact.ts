@@ -24,7 +24,7 @@ export const POST: APIRoute = async ({ request }) => {
   if (!name || !message || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ ok: false, error: 'invalid' }, 422);
 
   const key = import.meta.env.RESEND_API_KEY;
-  const to = import.meta.env.CONTACT_TO;
+  const to = import.meta.env.CONTACT_TO || 'Michael@hokkinen.com';
   const from = import.meta.env.CONTACT_FROM || 'Michael Hokkinen site <onboarding@resend.dev>';
   if (!key || !to) return json({ ok: false, error: 'not_configured' }, 503);
 
