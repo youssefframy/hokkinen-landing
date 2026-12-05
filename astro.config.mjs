@@ -20,4 +20,9 @@ export default defineConfig({
   },
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   build: { inlineStylesheets: 'auto' },
+  vite: {
+    // Bundle these small pure-JS libraries into the server function. Vercel's file tracing missed
+    // @oslojs/encoding at runtime (ERR_MODULE_NOT_FOUND), so nothing here is resolved at request time.
+    ssr: { noExternal: ['@oslojs/encoding', 'piccolore', 'clsx', 'cookie', 'devalue', 'html-escaper', 'mrmime'] },
+  },
 });

@@ -1,9 +1,5 @@
 import { $ as PrerenderClientAddressNotAvailable, A as GetStaticPathsInvalidRouteParam, B as MiddlewareNotAResponse, C as ClientAddressNotAvailable, L as LocalsNotAnObject, N as InvalidGetStaticPathsEntry, O as ForbiddenRewrite, P as InvalidGetStaticPathsReturn, Q as PageNumberParamNotFound, R as LocalsReassigned, S as CacheNotEnabled, X as NoMatchingStaticPathFound, _ as stripRequestBase, a as collapseDuplicateSlashes, at as StaticClientAddressNotAvailable, b as ActionsReturnedInvalidDataError, c as hasFileExtension, d as joinPaths, et as PrerenderDynamicEndpointPathCollide, f as prependForwardSlash, g as slash, h as removeTrailingForwardSlash, i as collapseDuplicateLeadingSlashes, it as RewriteWithBodyUsed, j as GetStaticPathsRequired, k as GetStaticPathsExpectedParams, l as isInternalPath, lt as AstroError, n as matchOrigin, nt as ReservedSlotName, o as collapseDuplicateTrailingSlashes, p as removeLeadingForwardSlash, q as NoManifestAvailable, r as appendForwardSlash, rt as ResponseSentError, s as fileExtension, ut as isAstroError, v as trimSlashes, w as EndpointDidNotReturnAResponse, x as AstroResponseHeadersReassigned, y as ActionNotFoundError, z as MiddlewareNoDataOrNextCalled } from "./chunks/remote_B75_m9V6.mjs";
-import { _ as isRoute500, a as renderJSX, b as generateCspDigest, c as createSlotValueFromString, d as renderTemplate, f as isRenderInstruction, g as isRoute404, h as isRoute3xx, i as renderPage, l as renderSlotToString, m as markHTMLString, n as AstroIntegrationLogger, o as renderComponent, p as isAstroComponentFactory, r as astroToRuntimeLogger, s as chunkToString, t as createConsoleLogger, u as isRenderTemplateResult, v as decodeKey, x as normalizeCspResourceEntry, y as decryptString } from "./chunks/console_D-3tBXy4.mjs";
-import { parse, stringify } from "devalue";
-import colors from "piccolore";
-import { parseCookie, stringifySetCookie } from "cookie";
-import { escape } from "html-escaper";
+import { S as normalizeCspResourceEntry, _ as isRoute500, a as renderJSX, b as decryptString, c as createSlotValueFromString, d as renderTemplate, f as isRenderInstruction, g as isRoute404, h as isRoute3xx, i as renderPage, l as renderSlotToString, m as markHTMLString, n as AstroIntegrationLogger, o as renderComponent, p as isAstroComponentFactory, r as astroToRuntimeLogger, s as chunkToString, t as createConsoleLogger, u as isRenderTemplateResult, v as s, x as generateCspDigest, y as decodeKey } from "./chunks/console_jEJCKYtQ.mjs";
 // node_modules/@astrojs/vercel/dist/serverless/constants.js
 /**
 * The edge function calls the node server at /_render,
@@ -26,7 +22,7 @@ var ASTRO_PATH_TOKEN_PARAM = "x_astro_path_token";
 var ASTRO_LOCALS_HEADER = "x-astro-locals";
 var ASTRO_MIDDLEWARE_SECRET_HEADER = "x-astro-middleware-secret";
 // \0virtual:astro-vercel:config
-var middlewareSecret = "cc365c41-d0f8-40bb-bf9b-975a13dd28ce";
+var middlewareSecret = "fb3da1e7-baaf-4ff6-9258-a34f3e0f39c6";
 // node_modules/astro/dist/core/middleware/noop-middleware.js
 var NOOP_MIDDLEWARE_FN = async (_ctx, next) => {
 	return await next();
@@ -186,11 +182,11 @@ var renderers = [];
 	}
 ].map(deserializeRouteInfo);
 // \0virtual:astro:pages
-var _page0 = () => import("./chunks/generic_CYS27RJi.mjs").then((n) => n.t);
+var _page0 = () => import("./chunks/generic_Dj0hkLiZ.mjs").then((n) => n.t);
 var _page1 = () => import("./chunks/contact_qqiRrWAq.mjs");
 var pageMap = /* @__PURE__ */ new Map([["node_modules/astro/dist/assets/endpoint/generic.js", _page0], ["src/pages/api/contact.ts", _page1]]);
 // \0virtual:astro:manifest
-var _manifest = deserializeManifest({"rootDir":"file:///Users/mac/Developer/michael-intercity/","cacheDir":"file:///Users/mac/Developer/michael-intercity/node_modules/.astro/","outDir":"file:///Users/mac/Developer/michael-intercity/dist/","srcDir":"file:///Users/mac/Developer/michael-intercity/src/","publicDir":"file:///Users/mac/Developer/michael-intercity/public/","buildClientDir":"file:///Users/mac/Developer/michael-intercity/dist/client/","buildServerDir":"file:///Users/mac/Developer/michael-intercity/.vercel/output/server/","adapterName":"@astrojs/vercel","assetsDir":"_astro","routes":[{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"type":"page","component":"_server-islands.astro","params":["name"],"segments":[[{"content":"_server-islands","dynamic":false,"spread":false}],[{"content":"name","dynamic":true,"spread":false}]],"pattern":"^\\/_server-islands\\/([^/]+?)\\/?$","prerender":false,"isIndex":false,"fallbackRoutes":[],"route":"/_server-islands/[name]","origin":"internal","distURL":[],"_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/_image","component":"node_modules/astro/dist/assets/endpoint/generic.js","params":[],"pathname":"/_image","pattern":"^\\/_image\\/?$","segments":[[{"content":"_image","dynamic":false,"spread":false}]],"type":"endpoint","prerender":false,"fallbackRoutes":[],"distURL":[],"isIndex":false,"origin":"internal","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/404","isIndex":false,"type":"page","pattern":"^\\/404\\/?$","segments":[[{"content":"404","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/404.astro","pathname":"/404","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/api/contact","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/contact\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"contact","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/contact.ts","pathname":"/api/contact","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/disclosure","isIndex":false,"type":"page","pattern":"^\\/disclosure\\/?$","segments":[[{"content":"disclosure","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/disclosure.astro","pathname":"/disclosure","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/sv/disclosure","isIndex":false,"type":"page","pattern":"^\\/sv\\/disclosure\\/?$","segments":[[{"content":"sv","dynamic":false,"spread":false}],[{"content":"disclosure","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sv/disclosure.astro","pathname":"/sv/disclosure","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/sv","isIndex":true,"type":"page","pattern":"^\\/sv\\/?$","segments":[[{"content":"sv","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sv/index.astro","pathname":"/sv","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/","isIndex":true,"type":"page","pattern":"^\\/$","segments":[],"params":[],"component":"src/pages/index.astro","pathname":"/","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}}],"serverLike":true,"middlewareMode":"classic","site":"https://michaelhokkinen.com","base":"/","trailingSlash":"ignore","compressHTML":"jsx","componentMetadata":[["/Users/mac/Developer/michael-intercity/src/pages/disclosure.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/sv/disclosure.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/index.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/sv/index.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/404.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/layouts/Base.astro",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/src/components/DisclosurePage.astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/disclosure@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:pages",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:manifest",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/manifest/ambient.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/fetch/default-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/base.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/app.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/entrypoints/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/build/app.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/entrypoints/prerender.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/middleware/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/middleware/astro-middleware.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/default-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/build-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/dev-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/not-found.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/routing/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/pages/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/rewrites/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/fetch/fetch-state.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/runtime/server.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/utils.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/routing/redirect-page.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/utils.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/middleware.js",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/sv/disclosure@_@astro",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/src/components/Home.astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/index@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/sv/index@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/404@_@astro",{"propagation":"in-tree","containsHead":false}]],"renderers":[],"clientDirectives":[["idle","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==`object`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};`requestIdleCallback`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(`astro:idle`))})();"],["load","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();"],["media","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()};if(t.value){let e=matchMedia(t.value);e.matches?n():e.addEventListener(`change`,n,{once:!0})}};(self.Astro||(self.Astro={})).media=e,window.dispatchEvent(new Event(`astro:media`))})();"],["only","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(`astro:only`))})();"],["visible","(function(){let e=(e,t,n)=>{let r=async()=>{await(await e())()},i=typeof t.value==`object`?t.value:void 0,a={rootMargin:i==null?void 0:i.rootMargin},o=new IntersectionObserver(e=>{for(let t of e)if(t.isIntersecting){o.disconnect(),r();break}},a);for(let e of n.children)o.observe(e)};(self.Astro||(self.Astro={})).visible=e,window.dispatchEvent(new Event(`astro:visible`))})();"]],"entryModules":{"\u0000noop-middleware":"virtual_astro_middleware.mjs","\u0000virtual:astro:server-island-manifest":"chunks/_virtual_astro_server-island-manifest_BhTW5IeR.mjs","\u0000virtual:astro:session-driver":"chunks/_virtual_astro_session-driver_BWWe3pKI.mjs","\u0000virtual:astro:actions/noop-entrypoint":"chunks/noop-entrypoint_CxXy0p4B.mjs","/Users/mac/Developer/michael-intercity/node_modules/astro/dist/assets/services/sharp.js":"chunks/sharp_BoSJjIAY.mjs","@astrojs/vercel/entrypoint":"entry.mjs","\u0000virtual:astro:page:src/pages/api/contact@_@ts":"chunks/contact_qqiRrWAq.mjs","\u0000virtual:astro:page:node_modules/astro/dist/assets/endpoint/generic@_@js":"chunks/generic_CYS27RJi.mjs","/Users/mac/Developer/michael-intercity/src/layouts/Base.astro?astro&type=script&index=0&lang.ts":"_astro/Base.astro_astro_type_script_index_0_lang.BbCKG5De.js","/Users/mac/Developer/michael-intercity/node_modules/astro/components/ClientRouter.astro?astro&type=script&index=0&lang.ts":"_astro/ClientRouter.astro_astro_type_script_index_0_lang.RRVCOuch.js","/Users/mac/Developer/michael-intercity/src/components/Contact.astro?astro&type=script&index=0&lang.ts":"_astro/Contact.astro_astro_type_script_index_0_lang.CXxjQqgk.js","/Users/mac/Developer/michael-intercity/src/components/Header.astro?astro&type=script&index=0&lang.ts":"_astro/Header.astro_astro_type_script_index_0_lang.jHj9RC6b.js","/Users/mac/Developer/michael-intercity/src/components/Podcast.astro?astro&type=script&index=0&lang.ts":"_astro/Podcast.astro_astro_type_script_index_0_lang.C0ed9fCV.js","/Users/mac/Developer/michael-intercity/src/components/Transformations.astro?astro&type=script&index=0&lang.ts":"_astro/Transformations.astro_astro_type_script_index_0_lang.Be_I6Vss.js","/Users/mac/Developer/michael-intercity/src/components/VideoEmbed.astro?astro&type=script&index=0&lang.ts":"_astro/VideoEmbed.astro_astro_type_script_index_0_lang.D-VncIYw.js","astro:scripts/page.js":"_astro/page.Bx2KSkeL.js","astro:scripts/before-hydration.js":""},"inlinedScripts":[["/Users/mac/Developer/michael-intercity/src/components/Contact.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`submit`,async e=>{let t=e.target.closest(`form[data-contact]`);if(!t)return;e.preventDefault();let n=t.querySelector(`[data-status]`),r=t.querySelector(`button[type=submit]`),i=(e,t)=>{n.dataset.state=e,n.textContent=t},a=Object.fromEntries(new FormData(t));if(!a.name?.trim()||!a.message?.trim()||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(a.email||``))return i(`error`,t.dataset.invalid);r.disabled=!0,i(`sending`,t.dataset.sending);try{let e=await fetch(t.action,{method:`POST`,headers:{\"content-type\":`application/json`},body:JSON.stringify(a)});if(!e.ok)throw Error(String(e.status));t.reset(),i(`ok`,t.dataset.ok)}catch{i(`error`,t.dataset.error)}finally{r.disabled=!1}});"],["/Users/mac/Developer/michael-intercity/src/components/Podcast.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`click`,e=>{let t=e.target.closest(`.pod__load`)?.closest(`[data-spotify-id]`);if(!t)return;e.preventDefault();let n=document.createElement(`iframe`);n.src=`https://open.spotify.com/embed/show/${t.dataset.spotifyId}?utm_source=generator&theme=0`,n.title=`The Michael Show on Spotify`,n.allow=`autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture`,n.loading=`lazy`,t.replaceChildren(n)});"],["/Users/mac/Developer/michael-intercity/src/components/VideoEmbed.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`click`,e=>{let t=e.target.closest(`.vid__btn`)?.closest(`[data-video-id]`);if(!t)return;let n=document.createElement(`iframe`);n.src=`https://www.youtube-nocookie.com/embed/${t.dataset.videoId}?autoplay=1&rel=0&modestbranding=1`,n.title=t.dataset.videoTitle||`Video`,n.allow=`autoplay; encrypted-media; picture-in-picture; fullscreen`,n.allowFullscreen=!0,t.replaceChildren(n),n.focus()});"]],"assets":["/404.html","/_astro/Base.Bo692o9n.css","/_astro/Base.astro_astro_type_script_index_0_lang.BbCKG5De.js","/_astro/ClientRouter.astro_astro_type_script_index_0_lang.RRVCOuch.js","/_astro/Header.astro_astro_type_script_index_0_lang.jHj9RC6b.js","/_astro/Transformations.astro_astro_type_script_index_0_lang.Be_I6Vss.js","/_astro/ankle-after.C4Q4AjRA.jpg","/_astro/ankle-before.DjEoR-bH.jpg","/_astro/ear-1-after.CEqKWIp5.jpg","/_astro/ear-1-before.BccBfgx4.jpg","/_astro/ear-2-after.lTxcaw_e.jpg","/_astro/ear-2-before.Df60LO75.jpg","/_astro/engine.CjrfLq6H.js","/_astro/hands-after.Bzqtkpgb.jpg","/_astro/hands-before.WOjgPQH_.jpg","/_astro/hero.Du8GS0Kk.jpg","/_astro/legs-after.CCUD-KHF.jpg","/_astro/legs-before.CJjnYJLe.jpg","/_astro/page.Bx2KSkeL.js","/_astro/page.Bx2KSkeL.js","/_astro/prefetch.GJhwodf8.js","/_astro/story.An71lIzv.jpg","/_astro/wrist-after.CwyVGz6R.jpg","/_astro/wrist-before.sATKUH3g.jpg","/disclosure/index.html","/favicon.svg","/fonts/boska-500-normal.woff2","/fonts/boska-700-normal.woff2","/fonts/general-sans-400-normal.woff2","/fonts/general-sans-500-normal.woff2","/fonts/general-sans-600-normal.woff2","/index.html","/og.png","/robots.txt","/sv/disclosure/index.html","/sv/index.html"],"i18n":{"fallbackType":"redirect","strategy":"pathname-prefix-other-locales","locales":["en","sv"],"defaultLocale":"en","domainLookupTable":{}},"buildFormat":"directory","checkOrigin":true,"actionBodySizeLimit":1048576,"serverIslandBodySizeLimit":1048576,"allowedDomains":[],"key":"Wf+boaMrR28CVP01hTc98sl93wdYKZsBJQ4kUTgeKak=","image":{},"devToolbar":{"enabled":false,"debugInfoOutput":""},"logLevel":"info","shouldInjectCspMetaTags":false});
+var _manifest = deserializeManifest({"rootDir":"file:///Users/mac/Developer/michael-intercity/","cacheDir":"file:///Users/mac/Developer/michael-intercity/node_modules/.astro/","outDir":"file:///Users/mac/Developer/michael-intercity/dist/","srcDir":"file:///Users/mac/Developer/michael-intercity/src/","publicDir":"file:///Users/mac/Developer/michael-intercity/public/","buildClientDir":"file:///Users/mac/Developer/michael-intercity/dist/client/","buildServerDir":"file:///Users/mac/Developer/michael-intercity/.vercel/output/server/","adapterName":"@astrojs/vercel","assetsDir":"_astro","routes":[{"file":"","links":[],"scripts":[],"styles":[],"routeData":{"type":"page","component":"_server-islands.astro","params":["name"],"segments":[[{"content":"_server-islands","dynamic":false,"spread":false}],[{"content":"name","dynamic":true,"spread":false}]],"pattern":"^\\/_server-islands\\/([^/]+?)\\/?$","prerender":false,"isIndex":false,"fallbackRoutes":[],"route":"/_server-islands/[name]","origin":"internal","distURL":[],"_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/_image","component":"node_modules/astro/dist/assets/endpoint/generic.js","params":[],"pathname":"/_image","pattern":"^\\/_image\\/?$","segments":[[{"content":"_image","dynamic":false,"spread":false}]],"type":"endpoint","prerender":false,"fallbackRoutes":[],"distURL":[],"isIndex":false,"origin":"internal","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/404","isIndex":false,"type":"page","pattern":"^\\/404\\/?$","segments":[[{"content":"404","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/404.astro","pathname":"/404","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/api/contact","isIndex":false,"type":"endpoint","pattern":"^\\/api\\/contact\\/?$","segments":[[{"content":"api","dynamic":false,"spread":false}],[{"content":"contact","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/api/contact.ts","pathname":"/api/contact","prerender":false,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/disclosure","isIndex":false,"type":"page","pattern":"^\\/disclosure\\/?$","segments":[[{"content":"disclosure","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/disclosure.astro","pathname":"/disclosure","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/sv/disclosure","isIndex":false,"type":"page","pattern":"^\\/sv\\/disclosure\\/?$","segments":[[{"content":"sv","dynamic":false,"spread":false}],[{"content":"disclosure","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sv/disclosure.astro","pathname":"/sv/disclosure","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/sv","isIndex":true,"type":"page","pattern":"^\\/sv\\/?$","segments":[[{"content":"sv","dynamic":false,"spread":false}]],"params":[],"component":"src/pages/sv/index.astro","pathname":"/sv","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}},{"file":"","links":[],"scripts":[{"type":"external","value":"_astro/page.Bx2KSkeL.js"}],"styles":[],"routeData":{"route":"/","isIndex":true,"type":"page","pattern":"^\\/$","segments":[],"params":[],"component":"src/pages/index.astro","pathname":"/","prerender":true,"fallbackRoutes":[],"distURL":[],"origin":"project","_meta":{"trailingSlash":"ignore"}}}],"serverLike":true,"middlewareMode":"classic","site":"https://michaelhokkinen.com","base":"/","trailingSlash":"ignore","compressHTML":"jsx","componentMetadata":[["/Users/mac/Developer/michael-intercity/src/pages/disclosure.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/sv/disclosure.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/index.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/sv/index.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/pages/404.astro",{"propagation":"in-tree","containsHead":true}],["/Users/mac/Developer/michael-intercity/src/layouts/Base.astro",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/src/components/DisclosurePage.astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/disclosure@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:pages",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:manifest",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/manifest/ambient.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/fetch/default-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/base.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/app.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/app/entrypoints/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/build/app.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/entrypoints/prerender.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/middleware/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/middleware/astro-middleware.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/default-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/build-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/dev-handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/errors/not-found.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/routing/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/pages/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/rewrites/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/fetch/fetch-state.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/runtime/server.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/handler.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/actions/utils.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/core/routing/redirect-page.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/index.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/utils.js",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/node_modules/astro/dist/i18n/middleware.js",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/sv/disclosure@_@astro",{"propagation":"in-tree","containsHead":false}],["/Users/mac/Developer/michael-intercity/src/components/Home.astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/index@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/sv/index@_@astro",{"propagation":"in-tree","containsHead":false}],["\u0000virtual:astro:page:src/pages/404@_@astro",{"propagation":"in-tree","containsHead":false}]],"renderers":[],"clientDirectives":[["idle","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==`object`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};`requestIdleCallback`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(`astro:idle`))})();"],["load","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();"],["media","(function(){let e=(e,t)=>{let n=async()=>{await(await e())()};if(t.value){let e=matchMedia(t.value);e.matches?n():e.addEventListener(`change`,n,{once:!0})}};(self.Astro||(self.Astro={})).media=e,window.dispatchEvent(new Event(`astro:media`))})();"],["only","(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(`astro:only`))})();"],["visible","(function(){let e=(e,t,n)=>{let r=async()=>{await(await e())()},i=typeof t.value==`object`?t.value:void 0,a={rootMargin:i==null?void 0:i.rootMargin},o=new IntersectionObserver(e=>{for(let t of e)if(t.isIntersecting){o.disconnect(),r();break}},a);for(let e of n.children)o.observe(e)};(self.Astro||(self.Astro={})).visible=e,window.dispatchEvent(new Event(`astro:visible`))})();"]],"entryModules":{"\u0000noop-middleware":"virtual_astro_middleware.mjs","\u0000virtual:astro:server-island-manifest":"chunks/_virtual_astro_server-island-manifest_BhTW5IeR.mjs","\u0000virtual:astro:session-driver":"chunks/_virtual_astro_session-driver_BWWe3pKI.mjs","\u0000virtual:astro:actions/noop-entrypoint":"chunks/noop-entrypoint_CxXy0p4B.mjs","/Users/mac/Developer/michael-intercity/node_modules/astro/dist/assets/services/sharp.js":"chunks/sharp_BXVZphKb.mjs","@astrojs/vercel/entrypoint":"entry.mjs","\u0000virtual:astro:page:src/pages/api/contact@_@ts":"chunks/contact_qqiRrWAq.mjs","\u0000virtual:astro:page:node_modules/astro/dist/assets/endpoint/generic@_@js":"chunks/generic_Dj0hkLiZ.mjs","/Users/mac/Developer/michael-intercity/src/layouts/Base.astro?astro&type=script&index=0&lang.ts":"_astro/Base.astro_astro_type_script_index_0_lang.BbCKG5De.js","/Users/mac/Developer/michael-intercity/node_modules/astro/components/ClientRouter.astro?astro&type=script&index=0&lang.ts":"_astro/ClientRouter.astro_astro_type_script_index_0_lang.RRVCOuch.js","/Users/mac/Developer/michael-intercity/src/components/Contact.astro?astro&type=script&index=0&lang.ts":"_astro/Contact.astro_astro_type_script_index_0_lang.CXxjQqgk.js","/Users/mac/Developer/michael-intercity/src/components/Header.astro?astro&type=script&index=0&lang.ts":"_astro/Header.astro_astro_type_script_index_0_lang.jHj9RC6b.js","/Users/mac/Developer/michael-intercity/src/components/Podcast.astro?astro&type=script&index=0&lang.ts":"_astro/Podcast.astro_astro_type_script_index_0_lang.C0ed9fCV.js","/Users/mac/Developer/michael-intercity/src/components/Transformations.astro?astro&type=script&index=0&lang.ts":"_astro/Transformations.astro_astro_type_script_index_0_lang.Be_I6Vss.js","/Users/mac/Developer/michael-intercity/src/components/VideoEmbed.astro?astro&type=script&index=0&lang.ts":"_astro/VideoEmbed.astro_astro_type_script_index_0_lang.D-VncIYw.js","astro:scripts/page.js":"_astro/page.Bx2KSkeL.js","astro:scripts/before-hydration.js":""},"inlinedScripts":[["/Users/mac/Developer/michael-intercity/src/components/Contact.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`submit`,async e=>{let t=e.target.closest(`form[data-contact]`);if(!t)return;e.preventDefault();let n=t.querySelector(`[data-status]`),r=t.querySelector(`button[type=submit]`),i=(e,t)=>{n.dataset.state=e,n.textContent=t},a=Object.fromEntries(new FormData(t));if(!a.name?.trim()||!a.message?.trim()||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(a.email||``))return i(`error`,t.dataset.invalid);r.disabled=!0,i(`sending`,t.dataset.sending);try{let e=await fetch(t.action,{method:`POST`,headers:{\"content-type\":`application/json`},body:JSON.stringify(a)});if(!e.ok)throw Error(String(e.status));t.reset(),i(`ok`,t.dataset.ok)}catch{i(`error`,t.dataset.error)}finally{r.disabled=!1}});"],["/Users/mac/Developer/michael-intercity/src/components/Podcast.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`click`,e=>{let t=e.target.closest(`.pod__load`)?.closest(`[data-spotify-id]`);if(!t)return;e.preventDefault();let n=document.createElement(`iframe`);n.src=`https://open.spotify.com/embed/show/${t.dataset.spotifyId}?utm_source=generator&theme=0`,n.title=`The Michael Show on Spotify`,n.allow=`autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture`,n.loading=`lazy`,t.replaceChildren(n)});"],["/Users/mac/Developer/michael-intercity/src/components/VideoEmbed.astro?astro&type=script&index=0&lang.ts","document.addEventListener(`click`,e=>{let t=e.target.closest(`.vid__btn`)?.closest(`[data-video-id]`);if(!t)return;let n=document.createElement(`iframe`);n.src=`https://www.youtube-nocookie.com/embed/${t.dataset.videoId}?autoplay=1&rel=0&modestbranding=1`,n.title=t.dataset.videoTitle||`Video`,n.allow=`autoplay; encrypted-media; picture-in-picture; fullscreen`,n.allowFullscreen=!0,t.replaceChildren(n),n.focus()});"]],"assets":["/404.html","/_astro/Base.Bo692o9n.css","/_astro/Base.astro_astro_type_script_index_0_lang.BbCKG5De.js","/_astro/ClientRouter.astro_astro_type_script_index_0_lang.RRVCOuch.js","/_astro/Header.astro_astro_type_script_index_0_lang.jHj9RC6b.js","/_astro/Transformations.astro_astro_type_script_index_0_lang.Be_I6Vss.js","/_astro/ankle-after.C4Q4AjRA.jpg","/_astro/ankle-before.DjEoR-bH.jpg","/_astro/ear-1-after.CEqKWIp5.jpg","/_astro/ear-1-before.BccBfgx4.jpg","/_astro/ear-2-after.lTxcaw_e.jpg","/_astro/ear-2-before.Df60LO75.jpg","/_astro/engine.CjrfLq6H.js","/_astro/hands-after.Bzqtkpgb.jpg","/_astro/hands-before.WOjgPQH_.jpg","/_astro/hero.Du8GS0Kk.jpg","/_astro/legs-after.CCUD-KHF.jpg","/_astro/legs-before.CJjnYJLe.jpg","/_astro/page.Bx2KSkeL.js","/_astro/page.Bx2KSkeL.js","/_astro/prefetch.GJhwodf8.js","/_astro/story.An71lIzv.jpg","/_astro/wrist-after.CwyVGz6R.jpg","/_astro/wrist-before.sATKUH3g.jpg","/disclosure/index.html","/favicon.svg","/fonts/boska-500-normal.woff2","/fonts/boska-700-normal.woff2","/fonts/general-sans-400-normal.woff2","/fonts/general-sans-500-normal.woff2","/fonts/general-sans-600-normal.woff2","/index.html","/og.png","/robots.txt","/sv/disclosure/index.html","/sv/index.html"],"i18n":{"fallbackType":"redirect","strategy":"pathname-prefix-other-locales","locales":["en","sv"],"defaultLocale":"en","domainLookupTable":{}},"buildFormat":"directory","checkOrigin":true,"actionBodySizeLimit":1048576,"serverIslandBodySizeLimit":1048576,"allowedDomains":[],"key":"GrtAUwjJ027HF9c0kLmmkJJXM4GDph/vuhAbnCoga58=","image":{},"devToolbar":{"enabled":false,"debugInfoOutput":""},"logLevel":"info","shouldInjectCspMetaTags":false});
 var manifestRoutes = _manifest.routes;
 var manifest = Object.assign(_manifest, {
 	renderers,
@@ -351,6 +347,717 @@ function rejectInvalidEncoding(state) {
 		status: 400,
 		statusText: "Bad Request"
 	});
+}
+// node_modules/devalue/src/constants.js
+var MAX_ARRAY_LEN = 2 ** 32 - 1;
+var MAX_ARRAY_INDEX = MAX_ARRAY_LEN - 1;
+// node_modules/devalue/src/utils.js
+var DevalueError = class extends Error {
+	/**
+	* @param {string} message
+	* @param {string[]} keys
+	* @param {any} [value] - The value that failed to be serialized
+	* @param {any} [root] - The root value being serialized
+	*/
+	constructor(message, keys, value, root) {
+		super(message);
+		this.name = "DevalueError";
+		this.path = keys.join("");
+		this.value = value;
+		this.root = root;
+	}
+};
+/**
+* Marks a Map key on the path being serialized. The key itself is recorded
+* right after the marker, so nothing is formatted or allocated per entry.
+*/
+var MAP_KEY = Symbol();
+/**
+* Formats the path recorded on the way to the value being serialized — a
+* property key, an array index, or `MAP_KEY` followed by a Map key — into
+* the segments a `DevalueError` joins. Only runs when an error is raised.
+* @param {any[]} keys
+* @param {(key: any) => string} format_map_key
+* @returns {string[]}
+*/
+function format_path(keys, format_map_key) {
+	/** @type {string[]} */
+	const path = [];
+	for (let i = 0; i < keys.length; i += 1) {
+		const segment = keys[i];
+		if (segment === MAP_KEY) path.push(`.get(${format_map_key(keys[++i])})`);
+		else if (typeof segment === "number") path.push(`[${segment}]`);
+		else path.push(stringify_key(segment));
+	}
+	return path;
+}
+var object_proto_names = /* @__PURE__ */ Object.getOwnPropertyNames(Object.prototype).sort().join("\0");
+/** @param {any} thing */
+function is_plain_object(thing) {
+	const proto = Object.getPrototypeOf(thing);
+	return proto === Object.prototype || proto === null || Object.getPrototypeOf(proto) === null || Object.getOwnPropertyNames(proto).sort().join("\0") === object_proto_names;
+}
+/** @param {any} thing */
+function get_type(thing) {
+	return Object.prototype.toString.call(thing).slice(8, -1);
+}
+/** @param {any} thing */
+function is_buffer(thing) {
+	return typeof Buffer !== "undefined" && Buffer.isBuffer(thing);
+}
+var needs_escape = /["<\\\u0000-\u001f\u2028\u2029]/;
+var surrogate = /[\ud800-\udfff]/;
+/** @type {(str: string) => boolean} */
+var is_well_formed = typeof String.prototype.isWellFormed === "function" ? (str) => str.isWellFormed() : (str) => !surrogate.test(str);
+var json_leaves_raw = /[<\u2028\u2029]/g;
+/** @type {Record<string, string>} */
+var raw_escapes = {
+	"<": "\\u003C",
+	"\u2028": "\\u2028",
+	"\u2029": "\\u2029"
+};
+/** @param {string} char */
+function escape_raw(char) {
+	return raw_escapes[char];
+}
+/** @param {string} str */
+function stringify_string(str) {
+	if (!needs_escape.test(str) && is_well_formed(str)) return `"${str}"`;
+	return JSON.stringify(str).replace(json_leaves_raw, escape_raw);
+}
+var MAX_CACHED_KEY_LENGTH = 64;
+/** @type {Map<string, string>} */
+var quoted_keys = /* @__PURE__ */ new Map();
+/** @param {string} key */
+function quote_key(key) {
+	if (key.length > MAX_CACHED_KEY_LENGTH) return stringify_string(key);
+	let quoted = quoted_keys.get(key);
+	if (quoted === void 0) {
+		if (quoted_keys.size >= 1024) quoted_keys.clear();
+		quoted = stringify_string(key);
+		quoted_keys.set(key, quoted);
+	}
+	return quoted;
+}
+/** @param {Record<string | symbol, any>} object */
+function enumerable_symbols(object) {
+	const symbols = Object.getOwnPropertySymbols(object);
+	return symbols.length === 0 ? symbols : symbols.filter((symbol) => Object.getOwnPropertyDescriptor(object, symbol)?.enumerable);
+}
+var is_identifier = /^[a-zA-Z_$][a-zA-Z_$0-9]*$/;
+/** @param {string} key */
+function stringify_key(key) {
+	return is_identifier.test(key) ? "." + key : "[" + JSON.stringify(key) + "]";
+}
+/** @param {number} n */
+function is_valid_array_index(n) {
+	if (!Number.isInteger(n)) return false;
+	if (n < 0) return false;
+	if (n > MAX_ARRAY_INDEX) return false;
+	return true;
+}
+/** @param {number} n */
+function is_valid_array_len(n) {
+	if (!Number.isInteger(n)) return false;
+	if (n < 0) return false;
+	if (n > MAX_ARRAY_LEN) return false;
+	return true;
+}
+/** @param {string} s */
+function is_valid_array_index_string(s) {
+	if (s.length === 0) return false;
+	if (s.length > 1 && s.charCodeAt(0) === 48) return false;
+	for (let i = 0; i < s.length; i++) {
+		const c = s.charCodeAt(i);
+		if (c < 48 || c > 57) return false;
+	}
+	return is_valid_array_index(+s);
+}
+/**
+* Returns the length of the leading run of valid array indices in `keys`.
+* @param {readonly string[]} keys
+*/
+function array_index_cut(keys) {
+	for (var i = keys.length - 1; i >= 0; i--) if (is_valid_array_index_string(keys[i])) break;
+	return i + 1;
+}
+/**
+* Finds the populated indices of an array.
+* @param {unknown[]} array
+*/
+function valid_array_indices(array) {
+	const keys = Object.keys(array);
+	keys.length = array_index_cut(keys);
+	return keys;
+}
+// node_modules/devalue/src/base64.js
+/**	@type {(array_buffer: ArrayBuffer) => string} */
+function encode_native(array_buffer) {
+	return new Uint8Array(array_buffer).toBase64();
+}
+/**	@type {(base64: string) => ArrayBuffer} */
+function decode_native(base64) {
+	return Uint8Array.fromBase64(base64).buffer;
+}
+/** @type {(array_buffer: ArrayBuffer) => string} */
+function encode_buffer(array_buffer) {
+	return Buffer.from(array_buffer).toString("base64");
+}
+/**	@type {(base64: string) => ArrayBuffer} */
+function decode_buffer(base64) {
+	return Uint8Array.from(Buffer.from(base64, "base64")).buffer;
+}
+/** @type {(array_buffer: ArrayBuffer) => string} */
+function encode_legacy(array_buffer) {
+	const array = new Uint8Array(array_buffer);
+	let binary = "";
+	const chunk_size = 32768;
+	for (let i = 0; i < array.length; i += chunk_size) {
+		const chunk = array.subarray(i, i + chunk_size);
+		binary += String.fromCharCode.apply(null, chunk);
+	}
+	return btoa(binary);
+}
+/**	@type {(base64: string) => ArrayBuffer} */
+function decode_legacy(base64) {
+	const binary_string = atob(base64);
+	const len = binary_string.length;
+	const array = new Uint8Array(len);
+	for (let i = 0; i < len; i++) array[i] = binary_string.charCodeAt(i);
+	return array.buffer;
+}
+var native = typeof Uint8Array.fromBase64 === "function";
+var buffer = typeof process === "object" && process.versions?.node !== void 0;
+var encode64 = native ? encode_native : buffer ? encode_buffer : encode_legacy;
+var decode64 = native ? decode_native : buffer ? decode_buffer : decode_legacy;
+// node_modules/devalue/src/operations.js
+/**
+* Merges caller-provided operation overrides over the defaults. Iterating the
+* default keys (rather than the override's own keys) means nullish members
+* fall back to the default, and inherited members — e.g. from a class
+* instance — are picked up.
+*
+* @template {Record<string, any>} T
+* @param {T} defaults
+* @param {Partial<T> | undefined} overrides
+* @returns {T}
+*/
+function merge_operations(defaults, overrides) {
+	if (!overrides) return defaults;
+	const merged = {};
+	for (const key of Object.keys(defaults)) merged[key] = overrides[key] ?? defaults[key];
+	return merged;
+}
+/** @type {{ kind: 'not-plain' }} */
+var NOT_PLAIN = /* @__PURE__ */ Object.freeze({ kind: "not-plain" });
+/** @type {{ kind: 'symbol-keys' }} */
+var SYMBOL_KEYS = /* @__PURE__ */ Object.freeze({ kind: "symbol-keys" });
+var default_stringify_operations = /* @__PURE__ */ Object.freeze({
+	identify: (value) => value,
+	typeOf: (value) => value === null ? "null" : typeof value,
+	toPrimitive: (value) => value,
+	tagOf: (value) => get_type(value),
+	isThenable: (value) => typeof value.then === "function",
+	toPromise: (thenable) => Promise.resolve(thenable),
+	unbox: (boxed) => boxed.valueOf(),
+	toISOString: (date) => isNaN(date.getDate()) ? "" : date.toISOString(),
+	toStringValue: (value) => value.toString(),
+	regExpInfo: (regexp) => ({
+		source: regexp.source,
+		flags: regexp.flags
+	}),
+	valuesOf: (set) => set,
+	entriesOf: (map) => map,
+	viewInfo: (view) => {
+		if (is_buffer(view)) view = new Uint8Array(view);
+		return {
+			buffer: view.buffer,
+			byteOffset: view.byteOffset,
+			byteLength: view.byteLength,
+			length: view.length,
+			bufferByteLength: view.buffer.byteLength
+		};
+	},
+	toArrayBuffer: (buffer) => buffer,
+	lengthOf: (array) => array.length,
+	hasOwn: (value, key) => Object.hasOwn(value, key),
+	indicesOf: (array) => valid_array_indices(array),
+	shapeOf: (value) => {
+		if (!is_plain_object(value)) return NOT_PLAIN;
+		if (enumerable_symbols(value).length > 0) return SYMBOL_KEYS;
+		return {
+			kind: Object.getPrototypeOf(value) === null ? "null-proto" : "plain",
+			keys: Object.keys(value)
+		};
+	},
+	get: (value, key) => value[key]
+});
+var array_buffer_byte_length = Object.getOwnPropertyDescriptor(ArrayBuffer.prototype, "byteLength")?.get;
+var shared_array_buffer_byte_length = typeof SharedArrayBuffer === "undefined" ? void 0 : Object.getOwnPropertyDescriptor(SharedArrayBuffer.prototype, "byteLength")?.get;
+var default_parse_operations = /* @__PURE__ */ Object.freeze({
+	fromPrimitive: (primitive) => primitive,
+	fromISOString: (iso) => new Date(iso),
+	fromStringValue: (tag, text) => {
+		if (tag === "URL") return new URL(text);
+		if (tag === "URLSearchParams") return new URLSearchParams(text);
+		return Temporal[tag.slice(9)].from(text);
+	},
+	fromArrayBuffer: (buffer) => buffer,
+	fromRegExpInfo: (source, flags) => new RegExp(source, flags),
+	fromViewInfo: (tag, buffer, byteOffset, length) => {
+		try {
+			array_buffer_byte_length.call(buffer);
+		} catch (error) {
+			if (!shared_array_buffer_byte_length) throw error;
+			shared_array_buffer_byte_length.call(buffer);
+		}
+		const Constructor = globalThis[tag];
+		return byteOffset !== void 0 ? new Constructor(buffer, byteOffset, length) : new Constructor(buffer);
+	},
+	box: (value) => Object(value),
+	createArray: (length) => new Array(length),
+	createSparseArray: (length) => {
+		/** @type {any[]} */
+		const array = [];
+		array[MAX_ARRAY_INDEX] = void 0;
+		delete array[MAX_ARRAY_INDEX];
+		array.length = length;
+		return array;
+	},
+	createObject: () => ({}),
+	createNullPrototypeObject: () => Object.create(null),
+	createSet: () => /* @__PURE__ */ new Set(),
+	createMap: () => /* @__PURE__ */ new Map(),
+	set: (target, key, value) => {
+		target[key] = value;
+	},
+	addValue: (set, value) => {
+		set.add(value);
+	},
+	addEntry: (map, key, value) => {
+		map.set(key, value);
+	}
+});
+// node_modules/devalue/src/parse.js
+function invalid() {
+	throw new Error("Invalid input");
+}
+/**
+* Revive a value serialized with `devalue.stringify`
+* @param {string} serialized
+* @param {Record<string, (value: any) => any>} [revivers]
+* @param {import('./types.js').ParseOptions} [options]
+*/
+function parse(serialized, revivers, options) {
+	return unflatten(JSON.parse(serialized), revivers, options);
+}
+/**
+* Revive a value flattened with `devalue.stringify`
+* @param {number | any[]} parsed
+* @param {Record<string, (value: any) => any>} [revivers]
+* @param {import('./types.js').ParseOptions} [options]
+*/
+function unflatten(parsed, revivers, options) {
+	/** @type {import('./types.js').ParseOperations} */
+	const ops = merge_operations(default_parse_operations, options?.operations);
+	if (typeof parsed === "number") return hydrate(parsed, true);
+	if (!Array.isArray(parsed) || parsed.length === 0) invalid();
+	const values = parsed;
+	const hydrated = Array(values.length);
+	/**
+	* A set of values currently being hydrated with custom revivers,
+	* used to detect invalid cyclical dependencies
+	* @type {Set<number> | null}
+	*/
+	let hydrating = null;
+	/**
+	* @param {number} index
+	* @returns {any}
+	*/
+	function get_raw(index) {
+		if (!is_valid_array_index(index) || index >= values.length) invalid();
+		return values[index];
+	}
+	/**
+	* @param {number} index
+	* @returns {any}
+	*/
+	function hydrate(index, standalone = false) {
+		if (index === -1) return ops.fromPrimitive(void 0);
+		if (index === -3) return ops.fromPrimitive(NaN);
+		if (index === -4) return ops.fromPrimitive(1e400);
+		if (index === -5) return ops.fromPrimitive(-1e400);
+		if (index === -6) return ops.fromPrimitive(-0);
+		if (standalone || typeof index !== "number") invalid();
+		if (index in hydrated) return hydrated[index];
+		if (index >= values.length) invalid();
+		const value = values[index];
+		if (!value || typeof value !== "object") hydrated[index] = ops.fromPrimitive(value);
+		else if (Array.isArray(value)) {
+			if (typeof value[0] === "string") {
+				const type = value[0];
+				const reviver = revivers && Object.hasOwn(revivers, type) ? revivers[type] : void 0;
+				if (reviver) {
+					let i = value[1];
+					if (typeof i !== "number") i = values.push(value[1]) - 1;
+					if (Object.hasOwn(hydrated, i)) return hydrated[index] = reviver(hydrated[i]);
+					hydrating ??= /* @__PURE__ */ new Set();
+					if (hydrating.has(i)) throw new Error("Invalid circular reference");
+					hydrating.add(i);
+					hydrated[index] = reviver(hydrate(i));
+					hydrating.delete(i);
+					return hydrated[index];
+				}
+				switch (type) {
+					case "Date":
+						hydrated[index] = ops.fromISOString(value[1]);
+						break;
+					case "Set":
+						const set = ops.createSet();
+						hydrated[index] = set;
+						for (let i = 1; i < value.length; i += 1) ops.addValue(set, hydrate(value[i]));
+						break;
+					case "Map":
+						const map = ops.createMap();
+						hydrated[index] = map;
+						for (let i = 1; i < value.length; i += 2) ops.addEntry(map, hydrate(value[i]), hydrate(value[i + 1]));
+						break;
+					case "RegExp":
+						hydrated[index] = ops.fromRegExpInfo(value[1], value[2]);
+						break;
+					case "Object": {
+						const wrapped_index = value[1];
+						if (!(wrapped_index === -3 || wrapped_index === -4 || wrapped_index === -5 || wrapped_index === -6)) {
+							const wrapped = get_raw(wrapped_index);
+							const is_bigint = Array.isArray(wrapped) && wrapped[0] === "BigInt";
+							if ((wrapped === void 0 || typeof wrapped === "object") && !is_bigint) invalid();
+						}
+						hydrated[index] = ops.box(hydrate(wrapped_index));
+						break;
+					}
+					case "BigInt":
+						hydrated[index] = ops.fromPrimitive(BigInt(value[1]));
+						break;
+					case "null":
+						const obj = ops.createNullPrototypeObject();
+						hydrated[index] = obj;
+						for (let i = 1; i < value.length; i += 2) {
+							const key = value[i];
+							if (typeof key !== "string") throw new Error("Cannot parse an object with a non-string key");
+							if (key === "__proto__") throw new Error("Cannot parse an object with a `__proto__` property");
+							ops.set(obj, key, hydrate(value[i + 1]));
+						}
+						break;
+					case "Int8Array":
+					case "Uint8Array":
+					case "Uint8ClampedArray":
+					case "Int16Array":
+					case "Uint16Array":
+					case "Float16Array":
+					case "Int32Array":
+					case "Uint32Array":
+					case "Float32Array":
+					case "Float64Array":
+					case "BigInt64Array":
+					case "BigUint64Array":
+					case "DataView": {
+						const buffer_index = value[1];
+						const raw = get_raw(buffer_index);
+						if (!Array.isArray(raw) || raw[0] !== "ArrayBuffer") invalid();
+						const buffer = hydrate(buffer_index);
+						hydrated[index] = ops.fromViewInfo(type, buffer, value[2], value[3]);
+						break;
+					}
+					case "ArrayBuffer": {
+						const base64 = value[1];
+						if (typeof base64 !== "string") throw new Error("Invalid ArrayBuffer encoding");
+						hydrated[index] = ops.fromArrayBuffer(decode64(base64));
+						break;
+					}
+					case "URL":
+					case "URLSearchParams":
+					case "Temporal.Duration":
+					case "Temporal.Instant":
+					case "Temporal.PlainDate":
+					case "Temporal.PlainTime":
+					case "Temporal.PlainDateTime":
+					case "Temporal.PlainMonthDay":
+					case "Temporal.PlainYearMonth":
+					case "Temporal.ZonedDateTime":
+						hydrated[index] = ops.fromStringValue(type, value[1]);
+						break;
+					default: throw new Error(`Unknown type ${type}`);
+				}
+			} else if (value[0] === -7) {
+				const len = value[1];
+				if (!is_valid_array_len(len)) invalid();
+				const array = ops.createSparseArray(len);
+				hydrated[index] = array;
+				for (let i = 2; i < value.length; i += 2) {
+					const idx = value[i];
+					if (!is_valid_array_index(idx) || idx >= len) invalid();
+					ops.set(array, idx, hydrate(value[i + 1]));
+				}
+			} else {
+				const array = ops.createArray(value.length);
+				hydrated[index] = array;
+				for (let i = 0; i < value.length; i += 1) {
+					const n = value[i];
+					if (n === -2) continue;
+					ops.set(array, i, hydrate(n));
+				}
+			}
+		} else {
+			const object = ops.createObject();
+			hydrated[index] = object;
+			for (const key of Object.keys(value)) {
+				if (key === "__proto__") throw new Error("Cannot parse an object with a `__proto__` property");
+				ops.set(object, key, hydrate(value[key]));
+			}
+		}
+		return hydrated[index];
+	}
+	return hydrate(0);
+}
+// node_modules/devalue/src/stringify.js
+/**
+* Turn a value into a JSON string that can be parsed with `devalue.parse`
+* @param {any} value
+* @param {Record<string, (value: any) => any>} [reducers]
+* @param {import('./types.js').StringifyOptions} [options]
+*/
+function stringify(value, reducers, options) {
+	const stringified = run(false, value, reducers, options);
+	return typeof stringified === "string" ? stringified : `[${stringified.join(",")}]`;
+}
+/**
+* @param {boolean} async
+* @param {any} value
+* @param {Record<string, (value: any) => any>} [reducers]
+* @param {import('./types.js').StringifyOptions} [options]
+*/
+function run(async, value, reducers, options) {
+	const ops = merge_operations(default_stringify_operations, options?.operations);
+	/** @type {any[]} */
+	const stringified = [];
+	/** @type {Map<any, number>} */
+	const indexes = /* @__PURE__ */ new Map();
+	/** @type {Array<{ key: string, fn: (value: any) => any }>} */
+	const custom = [];
+	if (reducers) for (const key of Object.getOwnPropertyNames(reducers)) custom.push({
+		key,
+		fn: reducers[key]
+	});
+	/** @type {any[]} */
+	let keys = [];
+	let p = 0;
+	/**
+	* @param {string} message
+	* @param {any} thing
+	* @returns {never}
+	*/
+	function error(message, thing) {
+		throw new DevalueError(message, format_path(keys, (key) => {
+			const key_type = ops.typeOf(key);
+			return key_type !== "object" && key_type !== "function" && key_type !== "symbol" ? stringify_primitive(ops.toPrimitive(key)) : "...";
+		}), thing, value);
+	}
+	/**
+	* @param {any} thing
+	* @param {number} [index]
+	*/
+	function flatten(thing, index) {
+		const type = ops.typeOf(thing);
+		if (type === "undefined") return -1;
+		/** @type {number | undefined} */
+		let number;
+		if (type === "number") {
+			number = ops.toPrimitive(thing);
+			if (Number.isNaN(number)) return -3;
+			if (number === 1e400) return -4;
+			if (number === -1e400) return -5;
+			if (number === 0 && 1 / number < 0) return -6;
+		}
+		const id = ops.identify(thing);
+		if (indexes.has(id)) return indexes.get(id);
+		index ??= p++;
+		indexes.set(id, index);
+		for (const { key, fn } of custom) {
+			const value = fn(thing);
+			if (value) {
+				stringified[index] = `["${key}",${flatten(value)}]`;
+				return index;
+			}
+		}
+		if (type === "function") error(`Cannot stringify a function`, thing);
+		else if (type === "symbol") error(`Cannot stringify a Symbol primitive`, thing);
+		/** @type {string | Promise<any>} */
+		let str = "";
+		if (type !== "object") str = stringify_primitive(type === "number" ? number : ops.toPrimitive(thing));
+		else if (ops.isThenable(thing)) {
+			if (!async) error(`Cannot stringify a Promise or thenable — use stringifyAsync instead`, thing);
+			const prev_keys = keys.slice();
+			str = ops.toPromise(thing).then((value) => {
+				keys = prev_keys;
+				const i = flatten(value, index);
+				if (i < 0) stringified[index] = i;
+			});
+			str.catch(() => {});
+		} else {
+			const tag = ops.tagOf(thing);
+			switch (tag) {
+				case "Number":
+				case "String":
+				case "Boolean":
+				case "BigInt":
+					str = `["Object",${flatten(ops.unbox(thing))}]`;
+					break;
+				case "Date":
+					str = `["Date","${ops.toISOString(thing)}"]`;
+					break;
+				case "URL":
+					str = `["URL",${stringify_string(ops.toStringValue(thing))}]`;
+					break;
+				case "URLSearchParams":
+					str = `["URLSearchParams",${stringify_string(ops.toStringValue(thing))}]`;
+					break;
+				case "RegExp":
+					const { source, flags } = ops.regExpInfo(thing);
+					str = flags ? `["RegExp",${stringify_string(source)},"${flags}"]` : `["RegExp",${stringify_string(source)}]`;
+					break;
+				case "Array": {
+					let mostly_dense = false;
+					const length = ops.lengthOf(thing);
+					str = "[";
+					for (let i = 0; i < length; i += 1) {
+						if (i > 0) str += ",";
+						if (ops.hasOwn(thing, i)) {
+							keys.push(i);
+							str += flatten(ops.get(thing, i));
+							keys.pop();
+						} else if (mostly_dense) str += -2;
+						else {
+							const populated_keys = ops.indicesOf(thing);
+							const population = populated_keys.length;
+							const d = String(length).length;
+							if ((length - population) * 3 > 4 + d + population * (d + 1)) {
+								str = "[-7," + length;
+								for (let j = 0; j < populated_keys.length; j++) {
+									const key = populated_keys[j];
+									keys.push(+key);
+									str += "," + key + "," + flatten(ops.get(thing, key));
+									keys.pop();
+								}
+								break;
+							} else {
+								mostly_dense = true;
+								str += -2;
+							}
+						}
+					}
+					str += "]";
+					break;
+				}
+				case "Set":
+					str = "[\"Set\"";
+					for (const value of ops.valuesOf(thing)) str += `,${flatten(value)}`;
+					str += "]";
+					break;
+				case "Map":
+					str = "[\"Map\"";
+					for (const [key, value] of ops.entriesOf(thing)) {
+						keys.push(MAP_KEY, key);
+						str += `,${flatten(key)},${flatten(value)}`;
+						keys.pop();
+						keys.pop();
+					}
+					str += "]";
+					break;
+				case "Int8Array":
+				case "Uint8Array":
+				case "Uint8ClampedArray":
+				case "Int16Array":
+				case "Uint16Array":
+				case "Float16Array":
+				case "Int32Array":
+				case "Uint32Array":
+				case "Float32Array":
+				case "Float64Array":
+				case "BigInt64Array":
+				case "BigUint64Array": {
+					const info = ops.viewInfo(thing);
+					str = "[\"" + tag + "\"," + flatten(info.buffer);
+					if (info.byteLength !== info.bufferByteLength) str += `,${info.byteOffset},${info.length}`;
+					str += "]";
+					break;
+				}
+				case "DataView": {
+					const info = ops.viewInfo(thing);
+					str = "[\"" + tag + "\"," + flatten(info.buffer);
+					if (info.byteLength !== info.bufferByteLength) str += `,${info.byteOffset},${info.byteLength}`;
+					str += "]";
+					break;
+				}
+				case "ArrayBuffer":
+					str = `["ArrayBuffer","${encode64(ops.toArrayBuffer(thing))}"]`;
+					break;
+				case "Temporal.Duration":
+				case "Temporal.Instant":
+				case "Temporal.PlainDate":
+				case "Temporal.PlainTime":
+				case "Temporal.PlainDateTime":
+				case "Temporal.PlainMonthDay":
+				case "Temporal.PlainYearMonth":
+				case "Temporal.ZonedDateTime":
+					str = `["${tag}",${stringify_string(ops.toStringValue(thing))}]`;
+					break;
+				default: {
+					const shape = ops.shapeOf(thing);
+					if (shape.kind === "not-plain") error(`Cannot stringify arbitrary non-POJOs`, thing);
+					if (shape.kind === "symbol-keys") error(`Cannot stringify POJOs with symbolic keys`, thing);
+					if (shape.kind === "null-proto") {
+						str = "[\"null\"";
+						for (const key of shape.keys) {
+							if (key === "__proto__") error(`Cannot stringify objects with __proto__ keys`, thing);
+							keys.push(key);
+							str += `,${quote_key(key)},${flatten(ops.get(thing, key))}`;
+							keys.pop();
+						}
+						str += "]";
+					} else {
+						str = "{";
+						let started = false;
+						for (const key of shape.keys) {
+							if (key === "__proto__") error(`Cannot stringify objects with __proto__ keys`, thing);
+							if (started) str += ",";
+							started = true;
+							keys.push(key);
+							str += `${quote_key(key)}:${flatten(ops.get(thing, key))}`;
+							keys.pop();
+						}
+						str += "}";
+					}
+				}
+			}
+		}
+		stringified[index] = str;
+		return index;
+	}
+	const index = flatten(value);
+	if (index < 0) return `${index}`;
+	return stringified;
+}
+/**
+* @param {any} thing
+* @returns {string}
+*/
+function stringify_primitive(thing) {
+	const type = typeof thing;
+	if (type === "string") return stringify_string(thing);
+	if (thing === void 0) return (-1).toString();
+	if (thing === 0 && 1 / thing < 0) return (-6).toString();
+	if (type === "bigint") return `["BigInt","${thing}"]`;
+	return String(thing);
 }
 // node_modules/astro/dist/core/build/util.js
 /**
@@ -606,6 +1313,213 @@ function createCallAction(context) {
 		Reflect.set(context, ACTION_API_CONTEXT_SYMBOL, true);
 		return baseAction.bind(context)(input);
 	};
+}
+// node_modules/cookie/dist/index.js
+/**
+* RegExp to match cookie-name in RFC 6265 sec 4.1.1
+* This refers out to the obsoleted definition of token in RFC 2616 sec 2.2
+* which has been replaced by the token definition in RFC 7230 appendix B.
+*
+* cookie-name       = token
+* token             = 1*tchar
+* tchar             = "!" / "#" / "$" / "%" / "&" / "'" /
+*                     "*" / "+" / "-" / "." / "^" / "_" /
+*                     "`" / "|" / "~" / DIGIT / ALPHA
+*
+* Note: Allowing more characters - https://github.com/jshttp/cookie/issues/191
+* Allow same range as cookie value, except `=`, which delimits end of name.
+*/
+var cookieNameRegExp = /^[\u0021-\u003A\u003C\u003E-\u007E]+$/;
+/**
+* RegExp to match cookie-value in RFC 6265 sec 4.1.1
+*
+* cookie-value      = *cookie-octet / ( DQUOTE *cookie-octet DQUOTE )
+* cookie-octet      = %x21 / %x23-2B / %x2D-3A / %x3C-5B / %x5D-7E
+*                     ; US-ASCII characters excluding CTLs,
+*                     ; whitespace DQUOTE, comma, semicolon,
+*                     ; and backslash
+*
+* Allowing more characters: https://github.com/jshttp/cookie/issues/191
+* Comma, backslash, and DQUOTE are not part of the parsing algorithm.
+*/
+var cookieValueRegExp = /^[\u0021-\u003A\u003C-\u007E]*$/;
+/**
+* RegExp to match invalid cookie values to be encoded, including `%` for roundtrip safety.
+*/
+var cookieOctetInvalidRegExp = /[\u0000-\u0020\u007F-\uFFFF",;\\%]/;
+/**
+* RegExp to match domain-value in RFC 6265 sec 4.1.1
+*
+* domain-value      = <subdomain>
+*                     ; defined in [RFC1034], Section 3.5, as
+*                     ; enhanced by [RFC1123], Section 2.1
+* <subdomain>       = <label> | <subdomain> "." <label>
+* <label>           = <let-dig> [ [ <ldh-str> ] <let-dig> ]
+*                     Labels must be 63 characters or less.
+*                     'let-dig' not 'letter' in the first char, per RFC1123
+* <ldh-str>         = <let-dig-hyp> | <let-dig-hyp> <ldh-str>
+* <let-dig-hyp>     = <let-dig> | "-"
+* <let-dig>         = <letter> | <digit>
+* <letter>          = any one of the 52 alphabetic characters A through Z in
+*                     upper case and a through z in lower case
+* <digit>           = any one of the ten digits 0 through 9
+*
+* Keep support for leading dot: https://github.com/jshttp/cookie/issues/173
+*
+* > (Note that a leading %x2E ("."), if present, is ignored even though that
+* character is not permitted, but a trailing %x2E ("."), if present, will
+* cause the user agent to ignore the attribute.)
+*/
+var domainValueRegExp = /^([.]?[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)([.][a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)*$/i;
+/**
+* RegExp to match path-value in RFC 6265 sec 4.1.1
+*
+* path-value        = <any CHAR except CTLs or ";">
+* CHAR              = %x01-7F
+*                     ; defined in RFC 5234 appendix B.1
+*/
+var pathValueRegExp = /^[\u0020-\u003A\u003D-\u007E]*$/;
+var NullObject = /* @__PURE__ */ (() => {
+	const C = function() {};
+	C.prototype = Object.create(null);
+	return C;
+})();
+/**
+* Parse a `Cookie` header.
+*
+* Parse the given cookie header string into an object
+* The object has the various cookies as keys(names) => values
+*/
+function parseCookie(str, options) {
+	const obj = new NullObject();
+	const len = str.length;
+	if (len < 2) return obj;
+	const dec = options?.decode ?? defaultDecode;
+	let index = 0;
+	do {
+		const eqIdx = eqIndex(str, index, len);
+		if (eqIdx === len) break;
+		const endIdx = endIndex(str, index, len);
+		if (eqIdx > endIdx) {
+			index = str.lastIndexOf(";", eqIdx - 1) + 1;
+			continue;
+		}
+		const key = valueSlice(str, index, eqIdx);
+		if (obj[key] === void 0) obj[key] = dec(valueSlice(str, eqIdx + 1, endIdx));
+		index = endIdx + 1;
+	} while (index < len);
+	return obj;
+}
+/**
+* Serialize data into a cookie header.
+*
+* Serialize a name value pair into a cookie string suitable for
+* http headers. An optional options object specifies cookie parameters.
+*
+* stringifySetCookie({ name: 'foo', value: 'bar', httpOnly: true })
+*   => "foo=bar; HttpOnly"
+*/
+function stringifySetCookie(cookie, options) {
+	const enc = options?.encode ?? defaultEncode;
+	if (!cookieNameRegExp.test(cookie.name)) throw new TypeError(`cookie name is invalid: ${cookie.name}`);
+	const value = cookie.value == null ? "" : enc(cookie.value);
+	if (enc !== defaultEncode && !cookieValueRegExp.test(value)) throw new TypeError(`cookie value is invalid: ${cookie.value}`);
+	let str = cookie.name + "=" + value;
+	if (cookie.maxAge !== void 0) {
+		if (!Number.isSafeInteger(cookie.maxAge)) throw new TypeError(`cookie maxAge is invalid: ${cookie.maxAge}`);
+		str += "; Max-Age=" + cookie.maxAge;
+	}
+	if (cookie.domain) {
+		if (!domainValueRegExp.test(cookie.domain)) throw new TypeError(`cookie domain is invalid: ${cookie.domain}`);
+		str += "; Domain=" + cookie.domain;
+	}
+	if (cookie.path) {
+		if (!pathValueRegExp.test(cookie.path)) throw new TypeError(`cookie path is invalid: ${cookie.path}`);
+		str += "; Path=" + cookie.path;
+	}
+	if (cookie.expires) {
+		const year = cookie.expires.getUTCFullYear();
+		if (!(year >= 1601 && year <= 9999)) throw new TypeError(`cookie expires is invalid: ${cookie.expires}`);
+		str += "; Expires=" + cookie.expires.toUTCString();
+	}
+	if (cookie.httpOnly) str += "; HttpOnly";
+	if (cookie.secure) str += "; Secure";
+	if (cookie.partitioned) str += "; Partitioned";
+	if (cookie.priority) switch (typeof cookie.priority === "string" ? cookie.priority.toLowerCase() : void 0) {
+		case "low":
+			str += "; Priority=Low";
+			break;
+		case "medium":
+			str += "; Priority=Medium";
+			break;
+		case "high":
+			str += "; Priority=High";
+			break;
+		default: throw new TypeError(`cookie priority is invalid: ${cookie.priority}`);
+	}
+	if (cookie.sameSite) switch (typeof cookie.sameSite === "string" ? cookie.sameSite.toLowerCase() : cookie.sameSite) {
+		case true:
+		case "strict":
+			str += "; SameSite=Strict";
+			break;
+		case "lax":
+			str += "; SameSite=Lax";
+			break;
+		case "none":
+			str += "; SameSite=None";
+			break;
+		default: throw new TypeError(`cookie sameSite is invalid: ${cookie.sameSite}`);
+	}
+	return str;
+}
+/**
+* Find the next `;` character, or return `len`.
+*/
+function endIndex(str, min, len) {
+	const index = str.indexOf(";", min);
+	return index === -1 ? len : index;
+}
+/**
+* Find the next `=` character, or return `len`.
+*/
+function eqIndex(str, min, len) {
+	const index = str.indexOf("=", min);
+	return index === -1 ? len : index;
+}
+/**
+* Slice out a value between startPod to max.
+*/
+function valueSlice(str, min, max) {
+	if (min === max) return "";
+	let start = min;
+	let end = max;
+	do {
+		const code = str.charCodeAt(start);
+		if (code !== 32 && code !== 9) break;
+	} while (++start < end);
+	while (end > start) {
+		const code = str.charCodeAt(end - 1);
+		if (code !== 32 && code !== 9) break;
+		end--;
+	}
+	return str.slice(start, end);
+}
+/**
+* URL-decode string value. Optimized to skip native call when no %.
+*/
+function defaultDecode(str) {
+	if (str.indexOf("%") === -1) return str;
+	try {
+		return decodeURIComponent(str);
+	} catch (e) {
+		return str;
+	}
+}
+/**
+* URL-encode string value. Optimized to skip native call for roundtrip-safe cookie-octet values.
+*/
+function defaultEncode(str) {
+	return cookieOctetInvalidRegExp.test(str) ? encodeURIComponent(str) : str;
 }
 // node_modules/astro/dist/core/cookies/cookies.js
 var DELETED_EXPIRATION = /* @__PURE__ */ new Date(0);
@@ -1053,7 +1967,7 @@ async function renderEndpoint(mod, context, isPrerendered, logger, state) {
 	const method = request.method.toUpperCase();
 	let handler = mod[method] ?? mod["ALL"];
 	if (!handler && method === "HEAD" && mod["GET"]) handler = mod["GET"];
-	if (isPrerendered && !["GET", "HEAD"].includes(method)) logger.warn("router", `${url.pathname} ${colors.bold(method)} requests are not available in static endpoints. Mark this page as server-rendered (\`export const prerender = false;\`) or update your config to \`output: 'server'\` to make all your pages server-rendered by default.`);
+	if (isPrerendered && !["GET", "HEAD"].includes(method)) logger.warn("router", `${url.pathname} ${s.bold(method)} requests are not available in static endpoints. Mark this page as server-rendered (\`export const prerender = false;\`) or update your config to \`output: 'server'\` to make all your pages server-rendered by default.`);
 	if (handler === void 0) {
 		logger.warn("router", `No API Route handler exists for the method "${method}" for the route "${url.pathname}".\nFound handlers: ${Object.keys(mod).map((exp) => JSON.stringify(exp)).join(", ")}\n` + ("all" in mod ? `One of the exported handlers is "all" (lowercase), did you mean to export 'ALL'?\n` : ""));
 		return new Response(null, { status: 404 });
@@ -1236,6 +2150,46 @@ function createEndpoint(manifest) {
 		partial: true
 	};
 }
+// node_modules/html-escaper/esm/index.js
+/**
+* Copyright (C) 2017-present by Andrea Giammarchi - @WebReflection
+*
+* Permission is hereby granted, free of charge, to any person obtaining a copy
+* of this software and associated documentation files (the "Software"), to deal
+* in the Software without restriction, including without limitation the rights
+* to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+* copies of the Software, and to permit persons to whom the Software is
+* furnished to do so, subject to the following conditions:
+*
+* The above copyright notice and this permission notice shall be included in
+* all copies or substantial portions of the Software.
+*
+* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+* THE SOFTWARE.
+*/
+var { replace } = "";
+var ca = /[&<>'"]/g;
+var esca = {
+	"&": "&amp;",
+	"<": "&lt;",
+	">": "&gt;",
+	"'": "&#39;",
+	"\"": "&quot;"
+};
+var pe = (m) => esca[m];
+/**
+* Safely escape HTML entities such as `&`, `<`, `>`, `"`, and `'`.
+* @param {string} es the input to safely escape
+* @returns {string} the escaped input, and it **throws** an error if
+*  the input type is unexpected, except for boolean and numbers,
+*  converted as string.
+*/
+var escape = (es) => replace.call(es, ca, pe);
 // node_modules/astro/dist/template/4xx.js
 /** Display all errors */
 function template({ title, pathname, statusCode = 404, tabTitle, body }) {
@@ -4368,7 +5322,7 @@ var FetchState = class {
 	getCsp() {
 		const state = this;
 		if (!this.manifest.csp) {
-			if (getEnvironment(this.manifest).runtimeMode === "production") this.logger.warn("csp", `context.csp was used when rendering the route ${colors.green(state.routeData.route)}, but CSP was not configured. For more information, see https://docs.astro.build/en/reference/configuration-reference/#securitycsp`);
+			if (getEnvironment(this.manifest).runtimeMode === "production") this.logger.warn("csp", `context.csp was used when rendering the route ${s.green(state.routeData.route)}, but CSP was not configured. For more information, see https://docs.astro.build/en/reference/configuration-reference/#securitycsp`);
 			return;
 		}
 		const warnedFallback = /* @__PURE__ */ new Set();
@@ -5789,7 +6743,7 @@ var entrypoint_default = { async fetch(request) {
 	if (hasValidMiddlewareSecret) {
 		overrideTrusted = true;
 		realPath = request.headers.get(ASTRO_PATH_HEADER);
-	} else if (url.searchParams.get("x_astro_path_token") === "cc365c41-d0f8-40bb-bf9b-975a13dd28ce") {
+	} else if (url.searchParams.get("x_astro_path_token") === "fb3da1e7-baaf-4ff6-9258-a34f3e0f39c6") {
 		overrideTrusted = true;
 		realPath = url.searchParams.get(ASTRO_PATH_PARAM);
 	}
