@@ -7,7 +7,18 @@ const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
+export const GET: APIRoute = () => json({ ok: false, error: 'method_not_allowed' }, 405);
+
 export const POST: APIRoute = async ({ request }) => {
+  try {
+    return await handle(request);
+  } catch (err) {
+    console.error('[contact] unexpected error:', err instanceof Error ? err.message : err);
+    return json({ ok: false, error: 'server_error' }, 500);
+  }
+};
+
+async function handle(request: Request): Promise<Response> {
   let data: Record<string, string> = {};
   try {
     const type = request.headers.get('content-type') || '';
@@ -47,4 +58,4 @@ export const POST: APIRoute = async ({ request }) => {
     return json({ ok: false, error: 'send_failed' }, 502);
   }
   return json({ ok: true });
-};
+}
