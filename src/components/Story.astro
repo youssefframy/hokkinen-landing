@@ -11,10 +11,9 @@ const t = getCopy(locale);
     <div class="story__text">
       <p class="mantra" data-reveal="fade">{t.story.mantra}</p>
       <h2 class="h2" id="story-h" data-split="lines">{t.story.title}</h2>
+      <p class="lede story__lede" data-split="lines">{t.story.lede}</p>
       <div class="prose">
-        <p data-split="lines">{t.story.p1}</p>
-        <p data-split="lines">{t.story.p2}</p>
-        <p data-split="lines">{t.story.p3}</p>
+        {t.story.paragraphs.map((para) => <p data-split="lines">{para}</p>)}
       </div>
     </div>
     <div class="story__media">

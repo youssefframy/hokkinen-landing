@@ -8,24 +8,17 @@ const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
 ---
 <section class="section take" id="take" data-tone="sand" aria-labelledby="take-h">
-  <div class="wrap take__head">
+  <div class="wrap">
     <p class="mantra" data-reveal="fade">{t.take.mantra}</p>
-    <h2 class="h2" id="take-h" data-split="lines">{t.take.title}</h2>
-    <p class="lede" data-split="lines">{t.take.intro}</p>
-  </div>
-  <div class="wrap take__layout">
-    <div class="take__stage" aria-hidden="true">
-      {t.take.items.map((it, i) => <span class:list={['stage__name', i === 0 && 'is-active']}>{it.name}</span>)}
+    <p class="take__kicker" data-reveal="fade">{t.take.kicker}</p>
+    <h2 class="display take__name" id="take-h" data-split="chars">{t.take.name}</h2>
+    <div class="grid take__row">
+      <p class="lede take__line" data-split="lines">{t.take.line}</p>
+      <div class="cta-col take__cta" data-reveal="up">
+        <Button href={site.cleanSlateUrl} sponsored resonate>{t.cta.order}</Button>
+        <Disclosure locale={locale} />
+      </div>
     </div>
-    <ol class="take__list">
-      {t.take.items.map((it) => (
-        <li class="prod">
-          <h3 class="h3">{it.name}</h3>
-          <p>{it.line}</p>
-          <Button href={site.referral} variant="ghost" sponsored resonate>{t.cta.shopItem.replace('{name}', it.name)}</Button>
-          <Disclosure locale={locale} />
-        </li>
-      ))}
-    </ol>
+    <p class="take__note" data-reveal="fade">{t.take.intro}</p>
   </div>
 </section>

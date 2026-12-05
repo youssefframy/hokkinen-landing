@@ -4,6 +4,7 @@ import { getCopy, type Locale } from '../i18n';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
+const nf = new Intl.NumberFormat(locale === 'sv' ? 'sv-SE' : 'en-GB', { notation: 'compact', maximumFractionDigits: 1 });
 ---
 <section class="section follow" id="follow" data-tone="dark" aria-labelledby="follow-h">
   <div class="band" aria-hidden="true"><canvas class="wave" data-wave="band"></canvas></div>
@@ -19,6 +20,9 @@ const t = getCopy(locale);
           <a class="row" href={site.links[key].href} rel="noopener" target="_blank" data-astro-prefetch="false" data-resonate>
             <span class="row__name">{row.name}</span>
             <span class="row__meta">{row.meta}</span>
+            {site.followers[key] ? (
+              <span class="row__count"><b>{nf.format(site.followers[key]!)}</b> {t.follow.followers}</span>
+            ) : null}
             <span class="row__arrow" aria-hidden="true">↗</span>
           </a>
         </li>

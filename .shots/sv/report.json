@@ -3,15 +3,15 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 80,
-    "loaderMs": 1710,
+    "loadMs": 72,
+    "loaderMs": 1728,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 44,
+      "lcpMs": 36,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 11088,
+    "height": 8335,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2269,
-    "loaderMs": 3608,
+    "loadMs": 2243,
+    "loaderMs": 3574,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1124,
+      "lcpMs": 1112,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 9227,
+    "height": 7474,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -86,8 +86,6 @@
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-04-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-05-rest.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-05-hover.png",
-    "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-rest.png",
-    "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-01-hero.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-02-scroll.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-03-scroll.png",
@@ -112,8 +110,8 @@
       "a \"SV\"",
       "a \"BOKA BOKA\"",
       "a \"BOKA EN SESSION BOKA EN SESSION\"",
-      "a \"HANDLA VIA MIN LÄNK HANDLA VIA MIN LÄNK\"",
-      "a \"TITTA TITTA\"",
+      "a \"BESTÄLL CLEAN SLATE BESTÄLL CLEAN SLATE\"",
+      "a \"LYSSNA LYSSNA\"",
       "a \"YOUTUBE @Michael33a ↗\"",
       "a \"INSTAGRAM Vardag och DM ↗\"",
       "a \"TIKTOK Kort och ärligt ↗\""
@@ -137,17 +135,6 @@
       },
       {
         "shot": "h-02",
-        "label": "button \"Spela upp video: hej då\"",
-        "interactive": true,
-        "primary": true,
-        "react": "moves",
-        "changed": [
-          "backgroundColor",
-          "transform"
-        ]
-      },
-      {
-        "shot": "h-03",
         "label": "button \"Skicka meddelande\"",
         "interactive": true,
         "primary": true,
@@ -161,7 +148,7 @@
         ]
       },
       {
-        "shot": "h-04",
+        "shot": "h-03",
         "label": "a \"Boka en session\"",
         "interactive": true,
         "primary": true,
@@ -173,8 +160,8 @@
         ]
       },
       {
-        "shot": "h-05",
-        "label": "a \"Handla via min länk\"",
+        "shot": "h-04",
+        "label": "a \"Beställ Clean Slate\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
@@ -187,7 +174,7 @@
         ]
       },
       {
-        "shot": "h-06",
+        "shot": "h-05",
         "label": "a \"YouTube @Michael33a\"",
         "interactive": true,
         "primary": false,
@@ -213,6 +200,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 45
+    "contrastNeedsReview": 33
   }
 }

@@ -1,0 +1,26 @@
+---
+import { getTestimonials } from '../data/testimonials';
+import { getCopy, type Locale } from '../i18n';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+const items = getTestimonials();
+---
+{items.length > 0 && (
+  <section class="section voices" id="transformations" data-tone="light" aria-labelledby="voices-h">
+    <div class="wrap">
+      <p class="mantra" data-reveal="fade">{t.transformations.mantra}</p>
+      <h2 class="h2" id="voices-h" data-split="lines">{t.transformations.title}</h2>
+      <p class="lede voices__intro" data-reveal="fade">{t.transformations.intro}</p>
+      <ul class="voices__list">
+        {items.map((it, i) => (
+          <li class="voice" data-reveal="up" data-delay={i * 0.06}>
+            <blockquote><p>{it.quote[locale]}</p></blockquote>
+            <p class="voice__by"><span>{it.name}</span>{it.context && <span class="voice__ctx">{it.context}</span>}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="voices__note">{t.transformations.note}</p>
+    </div>
+  </section>
+)}

@@ -54,17 +54,17 @@ per section as its marker (replaces the generic eyebrow).
 
 ## Composition (each section a different layout family)
 ```
-1 HERO       poster, full-bleed photo + 75% overlay, wave behind the name   | Midnight
-2 FOLLOW     index list, five full-width rows, hairline draws on hover      | Midnight (wave band on top)
-3 STORY      asymmetric pair: big statement left, offset portrait right     | Bone
-4 GOLD       full-bleed fact: giant "30" + one line, flat wave              | Gold
-5 TAKE       sticky narrative: giant product name swaps as items scroll     | Sand
-6 WATCH      latest video large + scroll-snap strip + podcast facade        | Midnight (wave band on top)
-7 CONTACT    asymmetric pair: heading left, form right                      | Bone
-8 FOOTER     finale: giant "Live like magic.", links, disclosure            | Midnight (wave band on top)
+1 HERO          poster, full-bleed photo + 75% overlay, wave behind the name   | Midnight
+2 FOLLOW        index list, rows with follower counts, hairline draws on hover | Midnight (wave band on top)
+3 ABOUT ME      asymmetric pair: statement + his own text left, stage photo right | Bone
+4 GOLD          full-bleed fact: giant "30" + one line, flat wave              | Gold
+5 WHAT I TAKE   one product poster: giant "CLEAN SLATE", one order button      | Sand
+6 TRANSFORMATIONS  staggered pull quotes (renders only when real quotes exist)  | Bone
+7 LISTEN        podcast only (Spotify facade, loads on click)                  | Midnight (wave band on top)
+8 CONTACT       Calendly button + message form                                 | Bone
+9 FOOTER        finale: giant "Live like magic.", links, disclosure            | Midnight (wave band on top)
 ```
-Wave appears on every dark and gold section; the light sections (Bone, Sand) are the quiet "listening" pauses.
-Mantra lines replace eyebrows: Awaken (hero, contact), Trust (story), Live like magic (take, watch, footer).
+Wave appears on every dark and gold section; light sections are the quiet "listening" pauses.
 
 ## Genericness test
 "Would a generic model land here?" A generic result would be: navy + gold, three product cards, fade-up on every
@@ -73,13 +73,11 @@ section, a centred hero over a gradient. Changed: no card grid (sticky narrative
 and the brief's Quicksand/Marcellus pairing was replaced.
 
 ## Decisions and assumptions to confirm with the client
-1. **Photography is placeholder** (Unsplash, credited on `/disclosure`): `src/assets/photos/hero.jpg`, `story.jpg`.
-2. **Video titles:** his real YouTube titles include health claims the brief says not to reuse (eczema, psoriasis, heavy metals, "works almost too well"). `src/data/site.ts › hideVideoTitles` hides them, and Shorts are excluded (vertical, break 16:9). What remains is a few long-form uploads with weak titles. Loosen only after the client reviews titles.
-3. **Links not supplied** (placeholders pointing at platform roots): Instagram, TikTok, Facebook. Not yet on the site: Amazon, email.
-4. **Booking:** `PUBLIC_BOOKING_URL` (Stripe link) empty, so "Book a session" scrolls to the contact form.
-5. **Product one-liners** are first-person drafts without claims; Michael must confirm them.
-6. **Swedish** is a plain translation and needs a native read.
-7. **Affiliate wording:** confirm The ROOT Brands' approved wording and whether affiliates may use its photos and logo.
-8. **Domain:** `https://michaelhokkinen.com` is a placeholder in `astro.config.mjs`, `src/data/site.ts`, `public/robots.txt`.
-9. **Contact form** needs `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM` (see `.env.example`).
-10. **Stack deviation from design.md:** the contact form is a vanilla script instead of a React island (saves about 45 KB); behaviour is identical.
+1. **Hero line:** "I help you take your health back into your own hands." Deliberately not "heal what big pharma can't" (a health claim that compares him to medicine; against the brief and likely ROOT Brands affiliate terms).
+2. **Booking** opens `https://calendly.com/mhokkinen` (override with `PUBLIC_BOOKING_URL`).
+3. **About me:** the copy in `story.paragraphs` (en.ts, sv.ts) is a placeholder draft; replace with his own text. The About photo is his own (stage photo); the hero photo is still an Unsplash placeholder (credited on `/disclosure`).
+4. **Follower counts:** `site.followers` in `src/data/site.ts`. A count shows only when a real number is set; empty rows show nothing.
+5. **One product, one link:** Clean Slate only, label "Order Clean Slate", one destination (`PUBLIC_CLEAN_SLATE_URL`, defaulting to his referral link until the exact Clean Slate page is supplied). It appears in the hero and the product section; remove the hero one if he wants it only once.
+6. **Podcast only:** YouTube videos, the video page and the YouTube feed code are removed. The YouTube row stays in the Follow list as a plain channel link.
+7. **Transformations:** `src/data/testimonials.ts` is empty, so the section is hidden in production. Add real quotes with each person's written permission and a wording review (health outcomes are a claims risk). `PUBLIC_SHOW_PLACEHOLDERS=1` shows sample cards for layout review only.
+8. **Still placeholders:** Instagram, TikTok and Facebook links (platform roots), Amazon and email (not on the site), domain (`michaelhokkinen.com`), Resend keys, Swedish native read, ROOT Brands affiliate wording, product line for Clean Slate.

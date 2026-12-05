@@ -1,6 +1,5 @@
 // Global motion for this site: runs once on the client, before the first page initializes.
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { onPage, onScroll, setLoaderExit, setLoaderFormat, setTransition } from '../engine';
 import { startFrequency, curtainState } from './frequency';
 
@@ -48,14 +47,4 @@ export function setupMotion() {
   };
   onScroll(({ y }) => frame(y));
   onPage(() => { last = 0; frame(scrollY); });
-
-  // "What I take": the sticky stage swaps to the product in view.
-  onPage(() => {
-    const names = [...document.querySelectorAll<HTMLElement>('.stage__name')];
-    const prods = [...document.querySelectorAll<HTMLElement>('.prod')];
-    if (!names.length || names.length !== prods.length) return;
-    const set = (i: number) => names.forEach((n, j) => n.classList.toggle('is-active', i === j));
-    set(0);
-    prods.forEach((p, i) => ScrollTrigger.create({ trigger: p, start: 'top 62%', end: 'bottom 62%', onToggle: (s) => s.isActive && set(i) }));
-  });
 }

@@ -8,12 +8,12 @@ const t = getCopy(locale);
 <div class="wrap" data-reveal="up">
 <div class="grid pod">
   <div class="pod__copy">
-    <h3 class="h2 pod__title">{t.watch.podcastTitle}</h3>
-    <p>{t.watch.podcastLine}</p>
-    <a class="pod__link" href={site.links.podcast.href} rel="noopener" target="_blank" data-astro-prefetch="false">{t.watch.podcastOpen}</a>
+    <h3 class="h2 pod__title">{t.listen.podcastTitle}</h3>
+    <p>{t.listen.podcastLine}</p>
+    <a class="pod__link" href={site.links.podcast.href} rel="noopener" target="_blank" data-astro-prefetch="false">{t.listen.podcastOpen}</a>
   </div>
   <div class="pod__player" data-spotify-id={site.spotifyShowId}>
-    <Button as="button" variant="ghost" class="pod__load" resonate>{t.watch.podcastPlay}</Button>
+    <Button as="button" variant="ghost" class="pod__load" resonate>{t.listen.podcastPlay}</Button>
   </div>
 </div>
 </div>

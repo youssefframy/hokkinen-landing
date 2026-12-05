@@ -1,0 +1,18 @@
+---
+import { getCopy, type Locale } from '../i18n';
+import Podcast from './Podcast.astro';
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getCopy(locale);
+---
+<section class="section listen" id="listen" data-tone="dark" aria-labelledby="listen-h">
+  <div class="band" aria-hidden="true"><canvas class="wave" data-wave="band"></canvas></div>
+  <div class="wrap grid listen__head">
+    <div class="listen__title">
+      <p class="mantra" data-reveal="fade">{t.listen.mantra}</p>
+      <h2 class="h2" id="listen-h" data-split="lines">{t.listen.title}</h2>
+    </div>
+    <p class="lede sub listen__lede" data-reveal="fade">{t.listen.intro}</p>
+  </div>
+  <Podcast locale={locale} />
+</section>

@@ -3,15 +3,15 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 59,
-    "loaderMs": 1719,
-    "settledMs": 3436,
+    "loadMs": 48,
+    "loaderMs": 1712,
+    "settledMs": 3419,
     "vitals": {
-      "lcpMs": 40,
+      "lcpMs": 32,
       "lcpElement": "p",
       "cls": 0.006
     },
-    "height": 2241,
+    "height": 2197,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1959,
-    "loaderMs": 3283,
-    "settledMs": 5202,
+    "loadMs": 1944,
+    "loaderMs": 3272,
+    "settledMs": 5209,
     "vitals": {
-      "lcpMs": 1076,
+      "lcpMs": 1056,
       "lcpElement": "p",
       "cls": 0.003
     },
-    "height": 1854,
+    "height": 1814,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -106,11 +106,11 @@
       "a \"SV\"",
       "a \"BOOK BOOK\"",
       "a \"Joshua Earle\"",
-      "a \"Luke Pamer\"",
       "a \"YouTube\"",
       "a \"Instagram\"",
       "a \"TikTok\"",
-      "a \"The Michael Show\""
+      "a \"The Michael Show\"",
+      "a \"Facebook\""
     ],
     "skipLinkFirst": true,
     "noVisibleFocus": [],

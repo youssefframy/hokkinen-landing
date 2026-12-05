@@ -3,15 +3,15 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 149,
-    "loaderMs": 1708,
+    "loadMs": 150,
+    "loaderMs": 1727,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 108,
+      "lcpMs": 112,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 11049,
+    "height": 8295,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -35,15 +35,15 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2354,
-    "loaderMs": 3704,
+    "loadMs": 2251,
+    "loaderMs": 3595,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1156,
+      "lcpMs": 1108,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 9221,
+    "height": 7496,
     "overflowX": false,
     "offenders": [],
     "h1": [
@@ -86,8 +86,6 @@
     "/Users/mac/Developer/michael-intercity/.shots/home/h-04-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/h-05-rest.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/h-05-hover.png",
-    "/Users/mac/Developer/michael-intercity/.shots/home/h-06-rest.png",
-    "/Users/mac/Developer/michael-intercity/.shots/home/h-06-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-01-hero.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-02-scroll.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-03-scroll.png",
@@ -112,8 +110,8 @@
       "a \"SV\"",
       "a \"BOOK BOOK\"",
       "a \"BOOK A SESSION BOOK A SESSION\"",
-      "a \"SHOP WITH MY LINK SHOP WITH MY LINK\"",
-      "a \"WATCH WATCH\"",
+      "a \"ORDER CLEAN SLATE ORDER CLEAN SLATE\"",
+      "a \"LISTEN LISTEN\"",
       "a \"YOUTUBE @Michael33a ↗\"",
       "a \"INSTAGRAM Daily life and DMs ↗\"",
       "a \"TIKTOK Short and honest ↗\""
@@ -137,17 +135,6 @@
       },
       {
         "shot": "h-02",
-        "label": "button \"Play video: hej då\"",
-        "interactive": true,
-        "primary": true,
-        "react": "moves",
-        "changed": [
-          "backgroundColor",
-          "transform"
-        ]
-      },
-      {
-        "shot": "h-03",
         "label": "button \"Send message\"",
         "interactive": true,
         "primary": true,
@@ -161,7 +148,7 @@
         ]
       },
       {
-        "shot": "h-04",
+        "shot": "h-03",
         "label": "a \"Book a session\"",
         "interactive": true,
         "primary": true,
@@ -173,8 +160,8 @@
         ]
       },
       {
-        "shot": "h-05",
-        "label": "a \"Shop with my link\"",
+        "shot": "h-04",
+        "label": "a \"Order Clean Slate\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
@@ -187,7 +174,7 @@
         ]
       },
       {
-        "shot": "h-06",
+        "shot": "h-05",
         "label": "a \"YouTube @Michael33a\"",
         "interactive": true,
         "primary": false,
@@ -213,6 +200,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 45
+    "contrastNeedsReview": 33
   }
 }

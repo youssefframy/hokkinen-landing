@@ -1,25 +1,25 @@
 {
-  "url": "http://127.0.0.1:4400/sv/watch",
+  "url": "http://127.0.0.1:4400/sv/disclosure",
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 68,
-    "loaderMs": 1713,
-    "settledMs": 3516,
+    "loadMs": 47,
+    "loaderMs": 1712,
+    "settledMs": 3451,
     "vitals": {
-      "lcpMs": 344,
-      "lcpElement": "img",
+      "lcpMs": 32,
+      "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 2920,
+    "height": 2328,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "TITTA OCH LYSSNA"
+      "INFORMATION\nOM LÄNKAR"
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Titta och lyssna | Michael Hokkinen",
+    "title": "Information om länkar | Michael Hokkinen",
     "glOn": false,
     "scrollFps": {
       "fps": 60,
@@ -31,27 +31,27 @@
       "title": "Michael Hokkinen | Väck din kraft. Lev som magi."
     },
     "idleMotion": true,
-    "idleAt": "top"
+    "idleAt": "35%"
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2368,
-    "loaderMs": 3714,
-    "settledMs": 5698,
+    "loadMs": 1943,
+    "loaderMs": 3273,
+    "settledMs": 5191,
     "vitals": {
-      "lcpMs": 2388,
-      "lcpElement": "img",
+      "lcpMs": 1036,
+      "lcpElement": "p",
       "cls": 0.003
     },
-    "height": 2966,
+    "height": 1835,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "TITTA OCH\nLYSSNA"
+      "INFORMATION\nOM LÄNKAR"
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Titta och lyssna | Michael Hokkinen",
+    "title": "Information om länkar | Michael Hokkinen",
     "glOn": false,
     "scrollFps": {
       "fps": 60,
@@ -105,12 +105,12 @@
       "a \"EN\"",
       "a \"SV\"",
       "a \"BOKA BOKA\"",
-      "button \"Spela upp video: hej då\"",
-      "button \"Spela upp video: 25 november 2026\"",
-      "button \"Spela upp video: 24 november 2026\"",
+      "a \"Joshua Earle\"",
       "a \"YouTube\"",
       "a \"Instagram\"",
-      "a \"TikTok\""
+      "a \"TikTok\"",
+      "a \"The Michael Show\"",
+      "a \"Facebook\""
     ],
     "skipLinkFirst": false,
     "noVisibleFocus": [],
@@ -131,14 +131,11 @@
       },
       {
         "shot": "h-02",
-        "label": "button \"Spela upp video: hej då\"",
+        "label": "a \"Joshua Earle\"",
         "interactive": true,
         "primary": true,
-        "react": "moves",
-        "changed": [
-          "backgroundColor",
-          "transform"
-        ]
+        "react": "pixels",
+        "changed": []
       },
       {
         "shot": "h-03",
@@ -166,6 +163,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 13
+    "contrastNeedsReview": 15
   }
 }

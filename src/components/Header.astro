@@ -3,15 +3,17 @@ import { site } from '../data/site';
 import { getCopy, pathFor, type Locale } from '../i18n';
 import LangSwitch from './LangSwitch.astro';
 import Button from './Button.astro';
+import { getTestimonials } from '../data/testimonials';
 
 const { locale, path } = Astro.props as { locale: Locale; path: string };
 const t = getCopy(locale);
 const home = pathFor('/', locale);
-const book = site.booking || `${home}#contact`;
+const book = site.booking;
 const links = [
   { href: `${home}#story`, label: t.nav.story },
   { href: `${home}#take`, label: t.nav.take },
-  { href: pathFor('/watch', locale), label: t.nav.watch },
+  ...(getTestimonials().length ? [{ href: `${home}#transformations`, label: t.nav.transformations }] : []),
+  { href: `${home}#listen`, label: t.nav.listen },
   { href: `${home}#contact`, label: t.nav.contact },
 ];
 ---
@@ -24,7 +26,7 @@ const links = [
   <a class="hdr__brand" href={home} aria-label={t.a11y.home}>{site.name}</a>
   <div class="hdr__end">
     <LangSwitch locale={locale} path={path} />
-    <Button class="hdr__cta" href={book} variant="ghost" small>{t.cta.bookShort}</Button>
+    <Button class="hdr__cta" href={book} variant="ghost" small external>{t.cta.bookShort}</Button>
   </div>
 </header>
 <nav class="menu" id="menu" aria-label={t.a11y.menu} inert>

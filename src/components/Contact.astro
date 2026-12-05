@@ -12,7 +12,7 @@ const t = getCopy(locale);
       <p class="mantra" data-reveal="fade">{t.contact.mantra}</p>
       <h2 class="h2" id="contact-h" data-split="lines">{t.contact.title}</h2>
       <p class="prose" data-reveal="fade">{t.contact.p}</p>
-      {site.booking && <Button href={site.booking} external resonate>{t.contact.pay}</Button>}
+      <Button href={site.booking} external resonate>{t.cta.pick}</Button>
     </div>
     <form class="form" method="post" action="/api/contact" data-contact novalidate
       data-ok={t.contact.form.ok} data-error={t.contact.form.error} data-invalid={t.contact.form.invalid} data-sending={t.contact.form.sending}>

@@ -1,8 +1,8 @@
-WARN  /                             sentence repeated 2x: "I earn a commission if you buy through my link."
-WARN  /sv/                          sentence repeated 2x: "Jag får en provision om du köper via min länk."
+WARN  /                             sentence repeated 3x: "I earn a commission if you buy through my link."
+WARN  /sv/                          sentence repeated 3x: "Jag får en provision om du köper via min länk."
 WARN  /disclosure                   sentence repeated 2x: "I earn a commission if you buy through my link."
 WARN  /sv/disclosure                sentence repeated 2x: "Jag får en provision om du köper via min länk."
 
-6 pages crawled from http://127.0.0.1:4400/
-heaviest page /sv/: ~507 KB | html 6 | JS 8 (gz) | CSS 6 (gz) | fonts 126 | images 361
+4 pages crawled from http://127.0.0.1:4400/
+heaviest page /sv/: ~611 KB | html 5 | JS 7 (gz) | CSS 6 (gz) | fonts 126 | images 465
 0 FAIL, 4 WARN

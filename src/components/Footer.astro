@@ -27,7 +27,7 @@ const social = [
         <span class="footer__h">{t.footer.links}</span>
         <a class="flink" href={site.links.merch.href} rel="noopener" target="_blank" data-astro-prefetch="false">{t.footer.merch}</a>
         <a class="flink" href={site.links.protocol.href} rel="noopener" target="_blank" data-astro-prefetch="false">{t.footer.protocol}</a>
-        <a class="flink" href={pathFor('/watch', locale)}>{t.nav.watch}</a>
+        <a class="flink" href={`${pathFor('/', locale)}#listen`}>{t.nav.listen}</a>
         <a class="flink" href={pathFor('/disclosure', locale)}>{t.footer.disclosure}</a>
       </nav>
       <div class="footer__col footer__col--c">

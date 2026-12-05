@@ -6,7 +6,8 @@ import Follow from './Follow.astro';
 import Story from './Story.astro';
 import GoldBlock from './GoldBlock.astro';
 import Take from './Take.astro';
-import Watch from './Watch.astro';
+import Testimonials from './Testimonials.astro';
+import Listen from './Listen.astro';
 import Contact from './Contact.astro';
 
 const { locale } = Astro.props as { locale: Locale };
@@ -17,6 +18,7 @@ const { locale } = Astro.props as { locale: Locale };
   <Story locale={locale} />
   <GoldBlock locale={locale} />
   <Take locale={locale} />
-  <Watch locale={locale} />
+  <Testimonials locale={locale} />
+  <Listen locale={locale} />
   <Contact locale={locale} />
 </Base>
