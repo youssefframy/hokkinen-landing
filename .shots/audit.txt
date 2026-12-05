@@ -1,4 +1,6 @@
+WARN  /                             sentence repeated 3x: "Free personal coaching included Buy through my link and I guide you pe"
+WARN  /sv/                          sentence repeated 3x: "Gratis personlig coachning ingår Köp via min länk så guidar jag dig pe"
 
 4 pages crawled from http://127.0.0.1:4400/
-heaviest page /sv/: ~2318 KB | html 8 | JS 8 (gz) | CSS 6 (gz) | fonts 126 | images 2169
-0 FAIL, 0 WARN
+heaviest page /sv/: ~1313 KB | html 8 | JS 8 (gz) | CSS 7 (gz) | fonts 126 | images 1163
+0 FAIL, 2 WARN

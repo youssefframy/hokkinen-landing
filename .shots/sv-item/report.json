@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 45,
-    "loaderMs": 1709,
-    "settledMs": 3431,
+    "loadMs": 47,
+    "loaderMs": 1725,
+    "settledMs": 3438,
     "vitals": {
-      "lcpMs": 28,
+      "lcpMs": 32,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
@@ -35,11 +35,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1947,
-    "loaderMs": 3275,
-    "settledMs": 5184,
+    "loadMs": 1945,
+    "loaderMs": 3274,
+    "settledMs": 5185,
     "vitals": {
-      "lcpMs": 1084,
+      "lcpMs": 1092,
       "lcpElement": "p",
       "cls": 0.003
     },

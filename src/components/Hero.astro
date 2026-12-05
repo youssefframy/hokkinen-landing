@@ -4,6 +4,7 @@ import hero from '../assets/photos/hero.jpg';
 import { site } from '../data/site';
 import { getCopy, type Locale } from '../i18n';
 import Button from './Button.astro';
+import Perk from './Perk.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
@@ -29,14 +30,17 @@ const t = getCopy(locale);
     <div class="hero__top">
       <p class="mantra" data-reveal="fade" data-intro data-delay="0.15">{t.hero.mantra}</p>
       <h1 class="display hero__title">
-        <span class="hero__line" data-split="chars" data-intro>{t.hero.first}</span>
-        <span class="hero__line" data-split="chars" data-intro data-delay="0.12">{t.hero.last}</span>
+        <span class="hero__line" data-split="chars" data-intro>{t.hero.line1}</span>
+        <span class="hero__line" data-split="chars" data-intro data-delay="0.12">{t.hero.line2}</span>
       </h1>
     </div>
     <div class="hero__foot">
       <p class="lede hero__sub" data-split="lines" data-intro data-delay="0.5">{t.hero.sub}</p>
       <div class="hero__ctas" data-reveal="up" data-intro data-delay="0.7">
-        <Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button>
+        <div class="cta-col">
+          <Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button>
+          <Perk locale={locale} />
+        </div>
       </div>
     </div>
   </div>

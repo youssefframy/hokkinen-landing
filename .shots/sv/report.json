@@ -3,19 +3,19 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 75,
-    "loaderMs": 1725,
+    "loadMs": 94,
+    "loaderMs": 1711,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 36,
+      "lcpMs": 44,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 12392,
+    "height": 13158,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "MICHAEL\nHOKKINEN"
+      "DET BÖRJAR\nINIFRÅN"
     ],
     "smallTargets": [],
     "glHidden": [],
@@ -35,19 +35,19 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2318,
-    "loaderMs": 3656,
+    "loadMs": 2335,
+    "loaderMs": 3658,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1112,
+      "lcpMs": 1176,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 11105,
+    "height": 11753,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "MICHAEL\nHOKKINEN"
+      "DET BÖRJAR\nINIFRÅN"
     ],
     "smallTargets": [],
     "glHidden": [],
@@ -88,6 +88,10 @@
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-05-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-rest.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/h-06-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-07-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-07-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-08-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/sv/h-08-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-01-hero.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-02-scroll.png",
     "/Users/mac/Developer/michael-intercity/.shots/sv/m-03-scroll.png",
@@ -166,6 +170,17 @@
       },
       {
         "shot": "h-04",
+        "label": "button \"Spela upp video: The Michael Show #22 me\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-05",
         "label": "button \"Skicka meddelande\"",
         "interactive": true,
         "primary": true,
@@ -179,7 +194,7 @@
         ]
       },
       {
-        "shot": "h-05",
+        "shot": "h-06",
         "label": "a \"Beställ Magic Drops\"",
         "interactive": true,
         "primary": true,
@@ -191,7 +206,7 @@
         ]
       },
       {
-        "shot": "h-06",
+        "shot": "h-07",
         "label": "a \"YouTube @Michael33a\"",
         "interactive": true,
         "primary": false,
@@ -202,6 +217,20 @@
           "borderColor",
           "textDecorationColor",
           "translate"
+        ]
+      },
+      {
+        "shot": "h-08",
+        "label": "a \"Titta på YouTube\"",
+        "interactive": true,
+        "primary": false,
+        "react": "moves",
+        "changed": [
+          "color",
+          "textDecorationColor",
+          "borderColor",
+          "transform",
+          "opacity"
         ]
       }
     ],
@@ -217,6 +246,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 31
+    "contrastNeedsReview": 37
   }
 }

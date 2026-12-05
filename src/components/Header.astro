@@ -7,7 +7,7 @@ import Button from './Button.astro';
 const { locale, path } = Astro.props as { locale: Locale; path: string };
 const t = getCopy(locale);
 const home = pathFor('/', locale);
-const book = site.booking;
+const contactHref = `${home}#contact`;
 const links = [
   { href: `${home}#story`, label: t.nav.story },
   { href: `${home}#take`, label: t.nav.take },
@@ -25,7 +25,7 @@ const links = [
   <a class="hdr__brand" href={home} aria-label={t.a11y.home}>{site.name}</a>
   <div class="hdr__end">
     <LangSwitch locale={locale} path={path} />
-    <Button class="hdr__cta" href={book} variant="ghost" small external>{t.cta.bookShort}</Button>
+    <Button class="hdr__cta" href={contactHref} variant="ghost" small>{t.cta.contact}</Button>
   </div>
 </header>
 <nav class="menu" id="menu" aria-label={t.a11y.menu} inert>

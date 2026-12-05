@@ -5,7 +5,7 @@ export const en = {
   meta: {
     title: 'Michael Hokkinen | Awaken your power. Live like magic.',
     description:
-      'I help people who have outgrown their life find clarity and courage to start their next chapter. Book a session, see what I take, listen.',
+      'I help people who have outgrown their life find clarity and courage to start their next chapter. Get in touch, see what I take, listen.',
     disclosureTitle: 'Disclosure',
     disclosureDescription: 'How I earn from links on this site, and what this site is not.',
     notFoundTitle: 'Lost the frequency',
@@ -15,15 +15,16 @@ export const en = {
     story: 'About me',
     take: 'What I take',
     transformations: 'Transformations',
-    listen: 'Listen',
+    listen: 'Watch and listen',
     contact: 'Contact',
     disclosure: 'Disclosure',
   },
-  cta: { book: 'Book a session', bookShort: 'Book', pick: 'Pick a time', order: 'Order Magic Drops', listen: 'Listen', send: 'Send message', home: 'Back home' },
+  cta: { contact: 'Contact', order: 'Order Magic Drops', listen: 'Listen', send: 'Send message', home: 'Back home' },
+  perk: { title: 'Free personal coaching included', text: 'Buy through my link and I guide you personally.' },
   hero: {
     mantra: 'Awaken your power.',
-    first: 'Michael',
-    last: 'Hokkinen',
+    line1: 'It starts',
+    line2: 'from within',
     sub: 'I help you take your health back into your own hands.',
     alt: 'A man sits on a rock above a sea of clouds at sunrise, looking out.',
   },
@@ -115,8 +116,9 @@ export const en = {
   },
   listen: {
     mantra: 'Live like magic.',
-    title: 'Listen',
+    title: 'Watch and listen',
     intro: 'Conversations about transformation, travel and the odd laugh.',
+    video: { label: 'The Michael Show #22', guest: 'with Clayton Thomas', play: 'Play video', open: 'Watch on YouTube' },
     podcastTitle: 'The Michael Show',
     podcastLine: 'New episodes on Spotify.',
     podcastPlay: 'Load the player',
@@ -124,7 +126,7 @@ export const en = {
   },
   contact: {
     mantra: 'Awaken your power.',
-    title: 'Book a session',
+    title: 'Contact me',
     p: 'Tell me what chapter you are leaving and what you hope for in the next one. I read every message and I reply myself.',
     form: {
       name: 'Name',

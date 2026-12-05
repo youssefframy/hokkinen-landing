@@ -6,7 +6,7 @@ export const sv: Copy = {
   meta: {
     title: 'Michael Hokkinen | Väck din kraft. Lev som magi.',
     description:
-      'Jag hjälper människor som vuxit ur sitt liv att hitta klarhet och mod för att börja sitt nästa kapitel. Boka en session, se vad jag tar, lyssna.',
+      'Jag hjälper människor som vuxit ur sitt liv att hitta klarhet och mod för att börja sitt nästa kapitel. Hör av dig, se vad jag tar, lyssna.',
     disclosureTitle: 'Information om länkar',
     disclosureDescription: 'Hur jag tjänar pengar på länkar på den här sidan, och vad sidan inte är.',
     notFoundTitle: 'Tappade frekvensen',
@@ -16,15 +16,16 @@ export const sv: Copy = {
     story: 'Om mig',
     take: 'Vad jag tar',
     transformations: 'Förvandlingar',
-    listen: 'Lyssna',
+    listen: 'Titta och lyssna',
     contact: 'Kontakt',
     disclosure: 'Information om länkar',
   },
-  cta: { book: 'Boka en session', bookShort: 'Boka', pick: 'Välj en tid', order: 'Beställ Magic Drops', listen: 'Lyssna', send: 'Skicka meddelande', home: 'Tillbaka hem' },
+  cta: { contact: 'Kontakt', order: 'Beställ Magic Drops', listen: 'Lyssna', send: 'Skicka meddelande', home: 'Tillbaka hem' },
+  perk: { title: 'Gratis personlig coachning ingår', text: 'Köp via min länk så guidar jag dig personligen.' },
   hero: {
     mantra: 'Väck din kraft.',
-    first: 'Michael',
-    last: 'Hokkinen',
+    line1: 'Det börjar',
+    line2: 'inifrån',
     sub: 'Jag hjälper dig att ta tillbaka din hälsa i dina egna händer.',
     alt: 'En man sitter på en klippa ovanför ett hav av moln i soluppgången och blickar ut.',
   },
@@ -116,8 +117,9 @@ export const sv: Copy = {
   },
   listen: {
     mantra: 'Lev som magi.',
-    title: 'Lyssna',
+    title: 'Titta och lyssna',
     intro: 'Samtal om förvandling, resor och ett och annat skratt.',
+    video: { label: 'The Michael Show #22', guest: 'med Clayton Thomas', play: 'Spela upp video', open: 'Titta på YouTube' },
     podcastTitle: 'The Michael Show',
     podcastLine: 'Nya avsnitt på Spotify.',
     podcastPlay: 'Ladda spelaren',
@@ -125,7 +127,7 @@ export const sv: Copy = {
   },
   contact: {
     mantra: 'Väck din kraft.',
-    title: 'Boka en session',
+    title: 'Kontakta mig',
     p: 'Berätta vilket kapitel du lämnar och vad du hoppas på i nästa. Jag läser varje meddelande och svarar själv.',
     form: {
       name: 'Namn',

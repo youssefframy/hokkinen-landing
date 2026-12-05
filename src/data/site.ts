@@ -4,14 +4,14 @@ const env = import.meta.env;
 export const site = {
   name: 'Michael Hokkinen',
   url: 'https://michaelhokkinen.com', // PLACEHOLDER: set the real domain (also in astro.config.mjs)
-  // "Book a session" opens his Calendly page.
-  booking: env.PUBLIC_BOOKING_URL || 'https://calendly.com/mhokkinen',
   // The one product link: Magic Drops, his ROOT Brands referral.
   productUrl: env.PUBLIC_PRODUCT_URL || 'https://therootbrands.com/collections/wellness?ref=michaelsh',
+  // The one featured video (privacy-friendly embed, loads on click).
+  video: { id: 'P4qh29WyDMA', url: 'https://www.youtube.com/watch?v=P4qh29WyDMA' },
   spotifyShowId: env.PUBLIC_SPOTIFY_SHOW_ID || '6WanSeNRaLxVmKKw8eVgXC',
   email: env.PUBLIC_CONTACT_EMAIL || 'Michael@hokkinen.com',
   links: {
-    youtube: { href: 'https://www.youtube.com/@Michael33a' },
+    youtube: { href: 'https://www.youtube.com/watch?v=P4qh29WyDMA' }, // opens the featured video
     podcast: { href: `https://open.spotify.com/show/${env.PUBLIC_SPOTIFY_SHOW_ID || '6WanSeNRaLxVmKKw8eVgXC'}` },
     // PLACEHOLDER: handles not supplied, these point at the platform roots until confirmed
     instagram: { href: 'https://www.instagram.com/' },

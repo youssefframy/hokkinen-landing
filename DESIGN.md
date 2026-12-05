@@ -5,7 +5,7 @@ Planning artifact for the build. Source of truth for decisions. Brand rationale 
 
 ## Brief
 - **Subject:** Michael Hokkinen, wellness creator (YouTube @Michael33a, podcast "The Michael Show", Instagram, TikTok).
-- **Jobs:** 1) book a session, 2) shop through his ROOT Brands referral link, 3) follow him.
+- **Jobs:** 1) contact him (form), 2) shop through his ROOT Brands referral link, 3) follow him.
 - **Audience:** people who already follow him and DM him about skin, gut and energy.
 - **Languages:** English (`/`) and Swedish (`/sv/`), Astro i18n routing, all copy in `src/i18n/`.
 - **Guardrails:** first person only; no claims to treat, cure or prevent a condition; the "I earn a commission" line was removed everywhere at the client's request (referral links keep `rel="sponsored noopener"`; `/disclosure` still explains affiliate links and "not medical advice"); "not medical advice" line.
@@ -61,7 +61,7 @@ per section as its marker (replaces the generic eyebrow).
 5 WHAT I TAKE   one product poster: giant "CLEAN SLATE", one order button      | Sand
 6 TRANSFORMATIONS  staggered pull quotes (renders only when real quotes exist)  | Bone
 7 LISTEN        podcast only (Spotify facade, loads on click)                  | Midnight (wave band on top)
-8 CONTACT       Calendly button + message form                                 | Bone
+8 CONTACT       "Contact me" message form                                 | Bone
 9 FOOTER        finale: giant "Live like magic.", links, disclosure            | Midnight (wave band on top)
 ```
 Wave appears on every dark and gold section; light sections are the quiet "listening" pauses.
@@ -74,10 +74,10 @@ and the brief's Quicksand/Marcellus pairing was replaced.
 
 ## Decisions and assumptions to confirm with the client
 1. **Hero line:** "I help you take your health back into your own hands." Deliberately not "heal what big pharma can't" (a health claim that compares him to medicine; against the brief and likely ROOT Brands affiliate terms).
-2. **Booking** opens `https://calendly.com/mhokkinen` (override with `PUBLIC_BOOKING_URL`).
+2. **Contact:** there is no booking calendar. The header "Contact" button scrolls to the message form at the end of the page (Calendly was removed everywhere at the client's request).
 3. **About me:** the copy in `story.paragraphs` (en.ts, sv.ts) is a placeholder draft; replace with his own text. The About photo is his own (stage photo); the hero photo is still an Unsplash placeholder (credited on `/disclosure`).
 4. **Follower counts:** `site.followers` in `src/data/site.ts`. A count shows only when a real number is set; empty rows show nothing.
 5. **One product, one link:** Magic Drops only, label "Order Magic Drops", one destination (`PUBLIC_PRODUCT_URL`, default `https://therootbrands.com/collections/wellness?ref=michaelsh`, a collection page, not a single product page). It appears in the hero and the product section; remove the hero one if he wants it only once.
 6. **Podcast only:** YouTube videos, the video page and the YouTube feed code are removed. The YouTube row stays in the Follow list as a plain channel link.
-7. **Transformations:** three written stories supplied by Michael (EN as given minus emoji; SV translated by me, needs a native read), each beside a before/after pair. **Matching of stories to photos is my best guess and must be confirmed:** story 1 = ear pair 2, story 2 = ear pair 1, story 3 = wrist + ankle pairs. Below them an infinite carousel (all pairs; next on the last slide returns to slide 1; autoplay pauses on hover/focus/touch, has a pause button, off under reduced motion), then the closing line "And many more to come. What are you waiting for?" with the product button. Pairs live in `src/data/transformations.ts`; squares are cropped from `src/assets/raw-transformation` (originals untouched). Each person shown needs written permission. Not used on purpose: the three Facebook screenshots of a named third party (Mark Eddison); two ready-made collages (`b198156f` has a burned-in "Psoriasis" label and blurred caption from someone's post, `e6fb38d2` looks like a generic internet image); and two photos with no "after" (`af0354ea`, `6fbb7e21`). The hands pair is cropped to avoid a name tattoo.
+7. **Transformations:** three written stories supplied by Michael (EN as given minus emoji; SV translated by me, needs a native read), each beside a before/after pair. **Matching confirmed by Michael:** story 1 (60 days) = leg pair, story 2 (10 days) = both ear pairs, story 3 (child) = wrist + ankle pairs. Below them an infinite carousel (all pairs; next on the last slide returns to slide 1; autoplay pauses on hover/focus/touch, has a pause button, off under reduced motion), then the closing line "And many more to come. What are you waiting for?" with the product button. Pairs live in `src/data/transformations.ts`; squares are cropped from `src/assets/raw-transformation` (originals untouched). Each person shown needs written permission. The 60-day leg pair comes from Facebook screenshots of a third party's post; cropped to the photos only (no interface, name or comments). Written permission from that person is still required. Not used on purpose: two ready-made collages (`b198156f` has a burned-in "Psoriasis" label and blurred caption from someone's post, `e6fb38d2` looks like a generic internet image); and two photos with no "after" (`af0354ea`, `6fbb7e21`). The hands pair is cropped to avoid a name tattoo.
 8. **Still placeholders:** Instagram, TikTok and Facebook links (platform roots), Amazon (not on the site). Contact messages go to Michael@hokkinen.com, domain (`michaelhokkinen.com`), Resend keys, Swedish native read, ROOT Brands affiliate wording, product line for Magic Drops.

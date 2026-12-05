@@ -4,6 +4,7 @@ import { storyMedia, carouselPairs } from '../data/transformations';
 import { site } from '../data/site';
 import { getCopy, type Locale } from '../i18n';
 import Button from './Button.astro';
+import Perk from './Perk.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
@@ -37,11 +38,11 @@ const sizes = '(min-width: 1024px) 22vw, 44vw';
             {storyMedia[i].map((pair) => (
               <div class="ba__imgs">
                 <figure class="ba__fig">
-                  <Picture src={pair.before} formats={['avif', 'webp']} widths={[400, 700, 1000]} sizes={sizes} alt={`${t.transformations.before}: ${story.title}`} loading="lazy" />
+                  <Picture src={pair.before} formats={['avif', 'webp']} widths={[360, 640]} sizes={sizes} alt={`${t.transformations.before}: ${story.title}`} loading="lazy" />
                   <figcaption class="ba__tag">{t.transformations.before}</figcaption>
                 </figure>
                 <figure class="ba__fig">
-                  <Picture src={pair.after} formats={['avif', 'webp']} widths={[400, 700, 1000]} sizes={sizes} alt={`${t.transformations.after}: ${story.title}`} loading="lazy" />
+                  <Picture src={pair.after} formats={['avif', 'webp']} widths={[360, 640]} sizes={sizes} alt={`${t.transformations.after}: ${story.title}`} loading="lazy" />
                   <figcaption class="ba__tag ba__tag--after">{t.transformations.after}</figcaption>
                 </figure>
               </div>
@@ -67,11 +68,11 @@ const sizes = '(min-width: 1024px) 22vw, 44vw';
           <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label={t.transformations.carousel.slide.replace('{n}', String(i + 1)).replace('{total}', String(carouselPairs.length))}>
             <div class="ba__imgs">
               <figure class="ba__fig">
-                <Picture src={pair.before} formats={['avif', 'webp']} widths={[400, 700]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.before} ${i + 1}`} loading="lazy" />
+                <Picture src={pair.before} formats={['avif', 'webp']} widths={[360, 640]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.before} ${i + 1}`} loading="lazy" />
                 <figcaption class="ba__tag">{t.transformations.before}</figcaption>
               </figure>
               <figure class="ba__fig">
-                <Picture src={pair.after} formats={['avif', 'webp']} widths={[400, 700]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.after} ${i + 1}`} loading="lazy" />
+                <Picture src={pair.after} formats={['avif', 'webp']} widths={[360, 640]} sizes="(min-width: 1024px) 20vw, 42vw" alt={`${t.transformations.after} ${i + 1}`} loading="lazy" />
                 <figcaption class="ba__tag ba__tag--after">{t.transformations.after}</figcaption>
               </figure>
             </div>
@@ -83,7 +84,10 @@ const sizes = '(min-width: 1024px) 22vw, 44vw';
     <div class="closing">
       <p class="closing__big" data-split="lines">{t.transformations.closing.big}</p>
       <p class="closing__ask" data-reveal="fade">{t.transformations.closing.ask}</p>
-      <div data-reveal="up"><Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button></div>
+      <div class="cta-col" data-reveal="up">
+        <Button href={site.productUrl} sponsored resonate>{t.cta.order}</Button>
+        <Perk locale={locale} />
+      </div>
     </div>
     <p class="voices__note">{t.transformations.note}</p>
   </div>

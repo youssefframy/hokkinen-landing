@@ -1,6 +1,9 @@
 ---
+import { site } from '../data/site';
 import { getCopy, type Locale } from '../i18n';
 import Podcast from './Podcast.astro';
+import VideoEmbed from './VideoEmbed.astro';
+import Button from './Button.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = getCopy(locale);
@@ -13,6 +16,12 @@ const t = getCopy(locale);
       <h2 class="h2" id="listen-h" data-split="lines">{t.listen.title}</h2>
     </div>
     <p class="lede sub listen__lede" data-reveal="fade">{t.listen.intro}</p>
+  </div>
+  <div class="wrap grid listen__video">
+    <div class="listen__player" data-reveal="clip"><VideoEmbed locale={locale} /></div>
+    <div class="listen__meta">
+      <Button href={site.video.url} variant="ghost" external>{t.listen.video.open}</Button>
+    </div>
   </div>
   <Podcast locale={locale} />
 </section>

@@ -3,19 +3,19 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 162,
-    "loaderMs": 1723,
+    "loadMs": 102,
+    "loaderMs": 1714,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 128,
+      "lcpMs": 48,
       "lcpElement": "span.loader__count",
       "cls": 0.006
     },
-    "height": 12292,
+    "height": 13058,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "MICHAEL\nHOKKINEN"
+      "IT STARTS\nFROM WITHIN"
     ],
     "smallTargets": [],
     "glHidden": [],
@@ -35,19 +35,19 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2327,
-    "loaderMs": 3677,
+    "loadMs": 2355,
+    "loaderMs": 3692,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 1116,
+      "lcpMs": 1172,
       "lcpElement": "span.loader__count",
       "cls": 0.003
     },
-    "height": 11017,
+    "height": 11664,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "MICHAEL\nHOKKINEN"
+      "IT STARTS\nFROM WITHIN"
     ],
     "smallTargets": [],
     "glHidden": [],
@@ -88,6 +88,10 @@
     "/Users/mac/Developer/michael-intercity/.shots/home/h-05-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/h-06-rest.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/h-06-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/home/h-07-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/home/h-07-hover.png",
+    "/Users/mac/Developer/michael-intercity/.shots/home/h-08-rest.png",
+    "/Users/mac/Developer/michael-intercity/.shots/home/h-08-hover.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-01-hero.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-02-scroll.png",
     "/Users/mac/Developer/michael-intercity/.shots/home/m-03-scroll.png",
@@ -166,6 +170,17 @@
       },
       {
         "shot": "h-04",
+        "label": "button \"Play video: The Michael Show #22 with Cl\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-05",
         "label": "button \"Send message\"",
         "interactive": true,
         "primary": true,
@@ -179,7 +194,7 @@
         ]
       },
       {
-        "shot": "h-05",
+        "shot": "h-06",
         "label": "a \"Order Magic Drops\"",
         "interactive": true,
         "primary": true,
@@ -191,7 +206,7 @@
         ]
       },
       {
-        "shot": "h-06",
+        "shot": "h-07",
         "label": "a \"YouTube @Michael33a\"",
         "interactive": true,
         "primary": false,
@@ -202,6 +217,20 @@
           "borderColor",
           "textDecorationColor",
           "translate"
+        ]
+      },
+      {
+        "shot": "h-08",
+        "label": "a \"Watch on YouTube\"",
+        "interactive": true,
+        "primary": false,
+        "react": "moves",
+        "changed": [
+          "color",
+          "textDecorationColor",
+          "borderColor",
+          "transform",
+          "opacity"
         ]
       }
     ],
@@ -217,6 +246,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 31
+    "contrastNeedsReview": 37
   }
 }

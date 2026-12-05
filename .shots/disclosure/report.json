@@ -3,9 +3,9 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 39,
-    "loaderMs": 1716,
-    "settledMs": 3418,
+    "loadMs": 43,
+    "loaderMs": 1711,
+    "settledMs": 3432,
     "vitals": {
       "lcpMs": 28,
       "lcpElement": "p",
@@ -35,11 +35,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 1974,
-    "loaderMs": 3311,
-    "settledMs": 5221,
+    "loadMs": 1959,
+    "loaderMs": 3274,
+    "settledMs": 5190,
     "vitals": {
-      "lcpMs": 1220,
+      "lcpMs": 1088,
       "lcpElement": "p",
       "cls": 0.003
     },
